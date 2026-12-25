@@ -1,4 +1,4 @@
-# PNGIconEditor 1.8
+# PNGIconEditor 1.9
 
 Editor de iconos PNG dobles, para AmigaOS 3. (c) 2026 Serkan Dursun
 

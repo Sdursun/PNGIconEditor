@@ -45,7 +45,7 @@ Todas las versiones están en la página [Releases](https://github.com/Sdursun/P
 
 Para mostrar iconos PNG, Workbench en AmigaOS 3 necesita una `icon.library` que los admita, por ejemplo la de Peter Keunecke.
 
-**El programa en español:** a partir de la versión 1.8 aparece en español por sí solo si el idioma del sistema es el español. En las preferencias del programa, el idioma debe estar en **Sistema** (**System**). Las correcciones de la traducción son bienvenidas; los textos están en `Catalogs/spanish.ct`. El [manual en español](docs/manual_es.md) está de momento solo aquí; el paquete 1.8 trae el manual en inglés, alemán y turco.
+**El programa en español:** a partir de la versión 1.8 aparece en español por sí solo si el idioma del sistema es el español. En las preferencias del programa, el idioma debe estar en **Sistema** (**System**). Las correcciones de la traducción son bienvenidas; los textos están en `Catalogs/spanish.ct`. Desde la versión 1.9 los paquetes incluyen también el [manual en español](docs/manual_es.md).
 
 ## Paquete de iconos
 

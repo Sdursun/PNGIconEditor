@@ -1,4 +1,4 @@
-# PNGIconEditor 1.8
+# PNGIconEditor 1.9
 
 AmigaOS 3 için ikili PNG ikon düzenleyici. (c) 2026 Serkan Dursun
 
@@ -222,7 +222,7 @@ Sağ Amiga P ya da Ayarlar menüsü.
 
 Ayarlar programın yanındaki `PNGIconEditor.prefs` dosyasındadır.
 
-Dil İngilizce, Türkçe ya da Almancadır. **System**, Locale ayarındaki dili alır, bu İspanyolca da olabilir: kataloğu programla gelir, kılavuzu İngilizcedir. Başka diller de eklenebilir, `Catalogs` çekmecesindeki `ReadMe` dosyasına bak.
+Dil İngilizce, Türkçe ya da Almancadır. **System**, Locale ayarındaki dili alır, bu İspanyolca da olabilir: kataloğu ve kılavuzu programla gelir. Başka diller de eklenebilir, `Catalogs` çekmecesindeki `ReadMe` dosyasına bak.
 
 ## Tuşlar
 
