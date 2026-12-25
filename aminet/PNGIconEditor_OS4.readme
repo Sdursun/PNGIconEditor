@@ -2,7 +2,7 @@ Short:        Icon editor for 24 bit icons
 Author:       Serkan Dursun
 Uploader:     Serkan Dursun
 Type:         gfx/edit
-Version:      1.7
+Version:      1.8
 Architecture: ppc-amigaos >= 4.1.0
 
 PNGIconEditor draws both images of an icon, Normal and Selected, and saves
@@ -30,8 +30,8 @@ SmartIcon with up to 256 colors.
 - puts new pictures into an icon that exists, its tool types stay
 - ARexx port
 - runs in a window on Workbench or on its own screen
-- English, German and Turkish, with an illustrated manual in each; other
-  languages can be added with a catalog
+- English, German and Turkish, with an illustrated manual in each; Spanish
+  as a catalog, other languages can be added in the same way
 
 Requirements: AmigaOS 4.1 Final Edition, a screen with 15 bit colors or
 more. This is a native PowerPC program; FreeType is built in.

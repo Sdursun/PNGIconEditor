@@ -21,7 +21,7 @@ Auf der Workbench hat ein Icon zwei Bilder: eines wird normal gezeigt, das ander
 - Eigenes Dateifenster, das die Icons mit ihren Bildern zeigt
 - Setzt neue Bilder in ein vorhandenes Icon ein, die Merkmale bleiben
 - ARexx-Port
-- Deutsch, Englisch und Türkisch; weitere Sprachen lassen sich mit einem Katalog ergänzen
+- Deutsch, Englisch, Türkisch und Spanisch (die Anleitung in den ersten drei); weitere Sprachen lassen sich mit einem Katalog ergänzen
 
 ## Bildschirmfotos
 

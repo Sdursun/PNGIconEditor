@@ -1,4 +1,4 @@
-# PNGIconEditor 1.7
+# PNGIconEditor 1.8
 
 Editor für Dual-PNG-Icons, für AmigaOS 3. (c) 2026 Serkan Dursun
 
@@ -222,7 +222,7 @@ Rechte Amiga-Taste P oder das Menü Einstellungen.
 
 Die Einstellungen stehen in der Datei `PNGIconEditor.prefs` neben dem Programm.
 
-Die Sprache ist Englisch, Türkisch oder Deutsch. **System** nimmt die aus den Voreinstellungen Locale. Weitere Sprachen kommen aus einem Katalog, siehe `ReadMe` in der Schublade `Catalogs`.
+Die Sprache ist Englisch, Türkisch oder Deutsch. **System** nimmt die aus den Voreinstellungen Locale, das kann auch Spanisch sein: sein Katalog ist dabei, die Anleitung ist englisch. Weitere Sprachen lassen sich ergänzen, siehe `ReadMe` in der Schublade `Catalogs`.
 
 ## Tasten
 

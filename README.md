@@ -21,7 +21,7 @@ On Workbench an icon has two pictures: one is shown normally, the other while th
 - File window of its own that shows the icons with their pictures
 - Puts new pictures into an existing icon; its tool types stay
 - ARexx port
-- English, German and Turkish; other languages can be added with a catalog
+- English, German, Turkish and Spanish (the manual in the first three); other languages can be added with a catalog
 
 ## Screenshots
 

@@ -2,7 +2,7 @@ Short:        Editor for dual PNG, SmartIcon, GlowIcon
 Author:       Serkan Dursun
 Uploader:     Serkan Dursun
 Type:         gfx/edit
-Version:      1.7
+Version:      1.8
 Architecture: m68k-amigaos >= 3.0.0
 
 PNGIconEditor draws both images of an icon, Normal and Selected, and saves
@@ -30,8 +30,8 @@ a GlowIcon or SmartIcon with up to 256 colors.
 - ARexx port
 - runs in a window on Workbench or on its own screen
 - window frames in the colors of the program, or those of the system
-- English, German and Turkish, with an illustrated manual in each; other
-  languages can be added with a catalog
+- English, German and Turkish, with an illustrated manual in each; Spanish
+  as a catalog, other languages can be added in the same way
 
 Requirements: 68020, AmigaOS 3.0, a screen with 15 bit colors or more
 (CyberGraphX or Picasso96), freetype2.library 2 (included), and an

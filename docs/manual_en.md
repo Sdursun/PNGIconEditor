@@ -1,4 +1,4 @@
-# PNGIconEditor 1.7
+# PNGIconEditor 1.8
 
 Editor for dual PNG icons, for AmigaOS 3. (c) 2026 Serkan Dursun
 
@@ -222,7 +222,7 @@ Right Amiga P or the menu Settings.
 
 The settings are in the file `PNGIconEditor.prefs` next to the program.
 
-The language is English, Turkish or German. **System** takes the one of the preferences Locale. Other languages come from a catalog, see `ReadMe` in the drawer `Catalogs`.
+The language is English, Turkish or German. **System** takes the one of the preferences Locale, that can also be Spanish: its catalog comes with the program, the manual is in English. More languages can be added, see `ReadMe` in the drawer `Catalogs`.
 
 ## Keys
 

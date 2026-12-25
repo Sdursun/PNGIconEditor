@@ -21,7 +21,7 @@ Workbench'te bir ikonun iki resmi vardır: biri normalde, diğeri ikon seçiliyk
 - İkonları resimleriyle gösteren kendi dosya penceresi
 - Var olan bir ikona yeni resim koyar, araç türleri korunur
 - ARexx kapısı
-- Türkçe, İngilizce ve Almanca; katalogla başka diller eklenebilir
+- Türkçe, İngilizce, Almanca ve İspanyolca (kılavuz ilk üçünde); katalogla başka diller eklenebilir
 
 ## Ekran görüntüleri
 
