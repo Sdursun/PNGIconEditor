@@ -21,7 +21,7 @@ Workbench'te bir ikonun iki resmi vardır: biri normalde, diğeri ikon seçiliyk
 - İkonları resimleriyle gösteren kendi dosya penceresi
 - Var olan bir ikona yeni resim koyar, araç türleri korunur
 - ARexx kapısı
-- Türkçe, İngilizce, Almanca ve İspanyolca (kılavuz ilk üçünde); katalogla başka diller eklenebilir
+- Türkçe, İngilizce, Almanca ve İspanyolca; katalogla başka diller eklenebilir
 
 ## Ekran görüntüleri
 
@@ -55,7 +55,7 @@ Download: [PNGIconPack.lha](https://github.com/Sdursun/PNGIconEditor/releases/do
 
 ## Belgeler
 
-- Kılavuz: [English](docs/manual_en.md), [Türkçe](docs/manual_tr.md), [Deutsch](docs/manual_de.md)
+- Kılavuz: [English](docs/manual_en.md), [Türkçe](docs/manual_tr.md), [Deutsch](docs/manual_de.md), [Español](docs/manual_es.md)
 - Paketlerin readme dosyaları: [AmigaOS 3](aminet/PNGIconEditor.readme), [AmigaOS 4](aminet/PNGIconEditor_OS4.readme), [MorphOS](aminet/PNGIconEditor_MorphOS.readme), [PNGIconPack](aminet/PNGIconPack.readme)
 
 Bu depoda belgeler ve resimler var, kaynak kod yok.

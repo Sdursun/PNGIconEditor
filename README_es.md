@@ -21,7 +21,7 @@ En Workbench un icono tiene dos imágenes: una se muestra normalmente y la otra 
 - Ventana de archivos propia que muestra los iconos con sus imágenes
 - Pone imágenes nuevas en un icono que ya existe y conserva sus tipos de herramienta (Tool Types)
 - Puerto ARexx
-- Español, inglés, alemán y turco (el manual, en los tres últimos); se pueden añadir otros idiomas con un catálogo
+- Español, inglés, alemán y turco; se pueden añadir otros idiomas con un catálogo
 
 ## Capturas de pantalla
 
@@ -31,7 +31,7 @@ En Workbench un icono tiene dos imágenes: una se muestra normalmente y la otra 
 
 | La ventana de archivos | Piezas preparadas |
 |---|---|
-| ![La ventana de archivos](docs/Images/en_files.png) | ![Piezas preparadas](screenshots/parts_es.png) |
+| ![La ventana de archivos](docs/Images/es_files.png) | ![Piezas preparadas](docs/Images/es_parts.png) |
 
 ## Descarga
 
@@ -45,7 +45,7 @@ Todas las versiones están en la página [Releases](https://github.com/Sdursun/P
 
 Para mostrar iconos PNG, Workbench en AmigaOS 3 necesita una `icon.library` que los admita, por ejemplo la de Peter Keunecke.
 
-**El programa en español:** a partir de la versión 1.8 aparece en español por sí solo si el idioma del sistema es el español. En las preferencias del programa, el idioma debe estar en **Sistema** (**System**). Las correcciones de la traducción son bienvenidas; los textos están en `Catalogs/spanish.ct`.
+**El programa en español:** a partir de la versión 1.8 aparece en español por sí solo si el idioma del sistema es el español. En las preferencias del programa, el idioma debe estar en **Sistema** (**System**). Las correcciones de la traducción son bienvenidas; los textos están en `Catalogs/spanish.ct`. El [manual en español](docs/manual_es.md) está de momento solo aquí; el paquete 1.8 trae el manual en inglés, alemán y turco.
 
 ## Paquete de iconos
 
@@ -57,9 +57,9 @@ Descarga: [PNGIconPack.lha](https://github.com/Sdursun/PNGIconEditor/releases/do
 
 ## Documentación
 
-- Manual: [English](docs/manual_en.md), [Türkçe](docs/manual_tr.md), [Deutsch](docs/manual_de.md)
+- Manual: [English](docs/manual_en.md), [Türkçe](docs/manual_tr.md), [Deutsch](docs/manual_de.md), **[Español](docs/manual_es.md)**
 - Archivos readme de los paquetes (en inglés): [AmigaOS 3](aminet/PNGIconEditor.readme), [AmigaOS 4](aminet/PNGIconEditor_OS4.readme), [MorphOS](aminet/PNGIconEditor_MorphOS.readme), [PNGIconPack](aminet/PNGIconPack.readme)
 
 Este repositorio contiene la documentación y las imágenes. No contiene el código fuente.
 
-(c) 2026 Serkan Dursun. El programa se ofrece sin ninguna garantía. Las licencias de los componentes que utiliza están en el [manual](docs/manual_en.md#licenses) (en inglés).
+(c) 2026 Serkan Dursun. El programa se ofrece sin ninguna garantía. Las licencias de los componentes que utiliza están en el [manual](docs/manual_es.md#licencias).

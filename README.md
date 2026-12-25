@@ -21,7 +21,7 @@ On Workbench an icon has two pictures: one is shown normally, the other while th
 - File window of its own that shows the icons with their pictures
 - Puts new pictures into an existing icon; its tool types stay
 - ARexx port
-- English, German, Turkish and Spanish (the manual in the first three); other languages can be added with a catalog
+- English, German, Turkish and Spanish; other languages can be added with a catalog
 
 ## Screenshots
 
@@ -55,7 +55,7 @@ Download: [PNGIconPack.lha](https://github.com/Sdursun/PNGIconEditor/releases/do
 
 ## Documentation
 
-- Manual: [English](docs/manual_en.md), [Türkçe](docs/manual_tr.md), [Deutsch](docs/manual_de.md)
+- Manual: [English](docs/manual_en.md), [Türkçe](docs/manual_tr.md), [Deutsch](docs/manual_de.md), [Español](docs/manual_es.md)
 - Readme files of the packages: [AmigaOS 3](aminet/PNGIconEditor.readme), [AmigaOS 4](aminet/PNGIconEditor_OS4.readme), [MorphOS](aminet/PNGIconEditor_MorphOS.readme), [PNGIconPack](aminet/PNGIconPack.readme)
 
 This repository has the documentation and the pictures. It does not contain the source code.

@@ -21,7 +21,7 @@ Auf der Workbench hat ein Icon zwei Bilder: eines wird normal gezeigt, das ander
 - Eigenes Dateifenster, das die Icons mit ihren Bildern zeigt
 - Setzt neue Bilder in ein vorhandenes Icon ein, die Merkmale bleiben
 - ARexx-Port
-- Deutsch, Englisch, Türkisch und Spanisch (die Anleitung in den ersten drei); weitere Sprachen lassen sich mit einem Katalog ergänzen
+- Deutsch, Englisch, Türkisch und Spanisch; weitere Sprachen lassen sich mit einem Katalog ergänzen
 
 ## Bildschirmfotos
 
@@ -55,7 +55,7 @@ Download: [PNGIconPack.lha](https://github.com/Sdursun/PNGIconEditor/releases/do
 
 ## Dokumentation
 
-- Anleitung: [English](docs/manual_en.md), [Türkçe](docs/manual_tr.md), [Deutsch](docs/manual_de.md)
+- Anleitung: [English](docs/manual_en.md), [Türkçe](docs/manual_tr.md), [Deutsch](docs/manual_de.md), [Español](docs/manual_es.md)
 - Readme-Dateien der Pakete: [AmigaOS 3](aminet/PNGIconEditor.readme), [AmigaOS 4](aminet/PNGIconEditor_OS4.readme), [MorphOS](aminet/PNGIconEditor_MorphOS.readme), [PNGIconPack](aminet/PNGIconPack.readme)
 
 Dieses Repository enthält die Dokumentation und die Bilder, nicht den Quellcode.
