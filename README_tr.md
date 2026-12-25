@@ -1,6 +1,6 @@
 # PNGIconEditor
 
-[English](README.md) | **Türkçe** | [Deutsch](README_de.md)
+[English](README.md) | **Türkçe** | [Deutsch](README_de.md) | [Español](README_es.md)
 
 AmigaOS 3, AmigaOS 4 ve MorphOS için ikon düzenleyici.
 

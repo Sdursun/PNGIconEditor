@@ -1,6 +1,6 @@
 # PNGIconEditor
 
-[English](README.md) | [Türkçe](README_tr.md) | **Deutsch**
+[English](README.md) | [Türkçe](README_tr.md) | **Deutsch** | [Español](README_es.md)
 
 Ein Icon-Editor für AmigaOS 3, AmigaOS 4 und MorphOS.
 
