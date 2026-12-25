@@ -37,15 +37,19 @@ On Workbench an icon has two pictures: one is shown normally, the other while th
 
 | System | Package | Needs |
 |---|---|---|
-| AmigaOS 3 | [PNGIconEditor.lha](https://aminet.net/package/gfx/edit/PNGIconEditor) (Aminet) | 68020, AmigaOS 3.0, a screen with 15 bit colors or more |
-| AmigaOS 4 | [PNGIconEditor_OS4.lha](https://aminet.net/package/gfx/edit/PNGIconEditor_OS4) (Aminet) | AmigaOS 4.1 |
-| MorphOS | [PNGIconEditor_MorphOS.lha](https://aminet.net/package/gfx/edit/PNGIconEditor_MorphOS) (Aminet) | MorphOS 3 |
+| AmigaOS 3 | [PNGIconEditor.lha](https://github.com/Sdursun/PNGIconEditor/releases/latest/download/PNGIconEditor.lha) ([Aminet](https://aminet.net/package/gfx/edit/PNGIconEditor)) | 68020, AmigaOS 3.0, a screen with 15 bit colors or more |
+| AmigaOS 4 | [PNGIconEditor_OS4.lha](https://github.com/Sdursun/PNGIconEditor/releases/latest/download/PNGIconEditor_OS4.lha) ([Aminet](https://aminet.net/package/gfx/edit/PNGIconEditor_OS4)) | AmigaOS 4.1 |
+| MorphOS | [PNGIconEditor_MorphOS.lha](https://github.com/Sdursun/PNGIconEditor/releases/latest/download/PNGIconEditor_MorphOS.lha) ([Aminet](https://aminet.net/package/gfx/edit/PNGIconEditor_MorphOS)) | MorphOS 3 |
+
+All versions are on the page [Releases](https://github.com/Sdursun/PNGIconEditor/releases).
 
 To show PNG icons, Workbench on AmigaOS 3 needs an `icon.library` that supports them, e.g. the one of Peter Keunecke.
 
 ## Icon pack
 
 **PNGIconPack** has 114 icons for the Workbench, drawn for this program: drawers, disks, programs, settings and files, each as a dual PNG icon and as a GlowIcon. It also has 40 icons that test how an `icon.library` shows transparency. The icons were made with the help of AI and may be used and changed in any way. See its [readme](aminet/PNGIconPack.readme).
+
+Download: [PNGIconPack.lha](https://github.com/Sdursun/PNGIconEditor/releases/download/iconpack-1.0/PNGIconPack.lha)
 
 ![PNGIconPack](screenshots/iconpack.png)
 

@@ -37,15 +37,19 @@ Auf der Workbench hat ein Icon zwei Bilder: eines wird normal gezeigt, das ander
 
 | System | Paket | Benötigt |
 |---|---|---|
-| AmigaOS 3 | [PNGIconEditor.lha](https://aminet.net/package/gfx/edit/PNGIconEditor) (Aminet) | 68020, AmigaOS 3.0, ein Bildschirm mit mindestens 15 Bit Farbtiefe |
-| AmigaOS 4 | [PNGIconEditor_OS4.lha](https://aminet.net/package/gfx/edit/PNGIconEditor_OS4) (Aminet) | AmigaOS 4.1 |
-| MorphOS | [PNGIconEditor_MorphOS.lha](https://aminet.net/package/gfx/edit/PNGIconEditor_MorphOS) (Aminet) | MorphOS 3 |
+| AmigaOS 3 | [PNGIconEditor.lha](https://github.com/Sdursun/PNGIconEditor/releases/latest/download/PNGIconEditor.lha) ([Aminet](https://aminet.net/package/gfx/edit/PNGIconEditor)) | 68020, AmigaOS 3.0, ein Bildschirm mit mindestens 15 Bit Farbtiefe |
+| AmigaOS 4 | [PNGIconEditor_OS4.lha](https://github.com/Sdursun/PNGIconEditor/releases/latest/download/PNGIconEditor_OS4.lha) ([Aminet](https://aminet.net/package/gfx/edit/PNGIconEditor_OS4)) | AmigaOS 4.1 |
+| MorphOS | [PNGIconEditor_MorphOS.lha](https://github.com/Sdursun/PNGIconEditor/releases/latest/download/PNGIconEditor_MorphOS.lha) ([Aminet](https://aminet.net/package/gfx/edit/PNGIconEditor_MorphOS)) | MorphOS 3 |
+
+Alle Versionen stehen auf der Seite [Releases](https://github.com/Sdursun/PNGIconEditor/releases).
 
 Damit die Workbench unter AmigaOS 3 PNG-Icons zeigt, braucht sie eine `icon.library`, die das unterstützt, z. B. die von Peter Keunecke.
 
 ## Icon-Paket
 
 **PNGIconPack** enthält 114 Icons für die Workbench: Schubladen, Laufwerke, Programme, Einstellungen und Dateien, jedes als Dual-PNG-Icon und als GlowIcon. Dazu kommen 40 Icons, die testen, wie eine `icon.library` Transparenz darstellt. Die Icons wurden mit Hilfe von KI erstellt und dürfen beliebig benutzt und verändert werden. Mehr steht in der [Readme-Datei](aminet/PNGIconPack.readme) (englisch).
+
+Download: [PNGIconPack.lha](https://github.com/Sdursun/PNGIconEditor/releases/download/iconpack-1.0/PNGIconPack.lha)
 
 ![PNGIconPack](screenshots/iconpack.png)
 
