@@ -1,0 +1,39 @@
+Short:        Icon editor for 24 bit icons
+Author:       Serkan Dursun
+Uploader:     Serkan Dursun
+Type:         gfx/edit
+Version:      1.7
+Architecture: ppc-amigaos >= 4.1.0
+
+PNGIconEditor draws both images of an icon, Normal and Selected, and saves
+them as one AmigaOS 4 icon with 24 bit colors and alpha channel, as a
+dual PNG icon for AmigaOS 3 and MorphOS, or as a GlowIcon or
+SmartIcon with up to 256 colors.
+
+- Normal and Selected side by side, copy, swap, or make the selected image
+  with an effect (Glow, Dark Glow, Darken, Brighten, Negative, Tint,
+  Edge light, Pressed button, Open drawer, GlowIcon); Test Click
+- canvas from 1 to 256 pixels, with ready drawings to start from
+- pencil, soft brush, spray, fill, line, curve, rectangle, ellipse, linear
+  and round gradient, mirror
+- draws color and alpha together, only the color or only the alpha channel,
+  and shows the alpha as gray; opacity and soft edges by numbers; alpha
+  saved and loaded as a gray PNG
+- selection as a frame, with lasso or magic wand; scale and turn it freely
+- 28 ready parts (arrows, signs...), and your own ones
+- text in any TrueType or OpenType font, shadow, outline, color changes
+- opens AmigaOS 4, PNG and dual PNG icons, and older icons
+- imports every picture format with a datatype, with a transparent color
+- its own file window shows the icons with their pictures: as a list,
+  small or large
+- palettes in .hex and .gpl format
+- puts new pictures into an icon that exists, its tool types stay
+- ARexx port
+- runs in a window on Workbench or on its own screen
+- English, German and Turkish, with an illustrated manual in each; other
+  languages can be added with a catalog
+
+Requirements: AmigaOS 4.1 Final Edition, a screen with 15 bit colors or
+more. This is a native PowerPC program; FreeType is built in.
+
+Start the icon Install, or copy the drawer anywhere.

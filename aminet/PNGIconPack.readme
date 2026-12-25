@@ -1,0 +1,39 @@
+Short:        114 icons with alpha, PNG and GlowIcon
+Author:       Serkan Dursun
+Uploader:     Serkan Dursun
+Type:         pix/picon
+Version:      1.0
+Architecture: generic
+
+114 icons for the Workbench, 64 x 64 pixels, each with a Normal and
+a Selected image: drawers open, disks light up, programs glow.
+
+- 36 drawers   System, Utilities, Prefs, Devs, Libs, Games, Music...
+- 12 disks     RAM, Workbench, Work, Floppy, CD, USB, SDCard...
+- 30 programs  Shell, Clock, Calculator, Paint, Browser...
+- 16 settings  Font, Input, ScreenMode, Sound, Time, WBPattern...
+- 20 files     Text, Guide, Picture, Module, Archive, HTML...
+
+Every icon is there twice:
+
+DualPNG    24 bit colors with soft edges and shadows, needs an
+           icon.library that shows PNG icons, e.g. the one of
+           Peter Keunecke
+GlowIcon   up to 256 colors, for AmigaOS 3.5 and later
+
+Preview.png shows all of them.
+
+The icons of drawers can be copied and renamed. For disks, programs and
+files replace only the images, so that the settings of the old icon stay:
+PNGIconEditor (gfx/edit) does this with "Put Pictures into Icon".
+ReadMe.txt explains it.
+
+There are also 40 icons that test how an icon.library shows transparency:
+SmartIcons (they need icon.library 46.4), PNG icons with large half
+transparent areas, and the same drawings in four formats to compare.
+
+Installation: unpack the archive anywhere and copy the icons you like.
+
+The icons were made with the help of AI (Claude, which drew them with
+pngicon, the Windows tool of PNGIconEditor). You may use and change them
+in any way you like.

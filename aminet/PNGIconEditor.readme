@@ -1,0 +1,41 @@
+Short:        Editor for dual PNG, SmartIcon, GlowIcon
+Author:       Serkan Dursun
+Uploader:     Serkan Dursun
+Type:         gfx/edit
+Version:      1.7
+Architecture: m68k-amigaos >= 3.0.0
+
+PNGIconEditor draws both images of an icon, Normal and Selected, and saves
+them as one dual PNG icon with 24 bit colors and alpha channel, or as
+a GlowIcon or SmartIcon with up to 256 colors.
+
+- Normal and Selected side by side, copy, swap, or make the selected image
+  with an effect (Glow, Dark Glow, Darken, Brighten, Negative, Tint,
+  Edge light, Pressed button, Open drawer, GlowIcon); Test Click
+- canvas from 1 to 256 pixels, with ready drawings to start from
+- pencil, soft brush, spray, fill, line, curve, rectangle, ellipse, linear
+  and round gradient, mirror
+- draws color and alpha together, only the color or only the alpha channel,
+  and shows the alpha as gray; opacity and soft edges by numbers; alpha
+  saved and loaded as a gray PNG
+- selection as a frame, with lasso or magic wand; scale and turn it freely
+- 28 ready parts (arrows, signs...), and your own ones
+- text in any TrueType or OpenType font, shadow, outline, color changes
+- opens PNG and dual PNG icons, icons of AmigaOS 4, and older icons
+- imports every picture format with a datatype, with a transparent color
+- its own file window shows the icons with their pictures: as a list,
+  small or large
+- palettes in .hex and .gpl format
+- puts new pictures into an icon that exists, its tool types stay
+- ARexx port
+- runs in a window on Workbench or on its own screen
+- window frames in the colors of the program, or those of the system
+- English, German and Turkish, with an illustrated manual in each; other
+  languages can be added with a catalog
+
+Requirements: 68020, AmigaOS 3.0, a screen with 15 bit colors or more
+(CyberGraphX or Picasso96), freetype2.library 2 (included), and an
+icon.library that shows PNG icons, e.g. the one of Peter Keunecke.
+
+Start the icon Install, or copy the drawer anywhere and freetype2.library
+to LIBS:.

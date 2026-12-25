@@ -1,0 +1,59 @@
+# PNGIconEditor
+
+[English](README.md) | [Türkçe](README_tr.md) | **Deutsch**
+
+Ein Icon-Editor für AmigaOS 3, AmigaOS 4 und MorphOS.
+
+Auf der Workbench hat ein Icon zwei Bilder: eines wird normal gezeigt, das andere, solange das Icon ausgewählt ist. PNGIconEditor zeichnet beide nebeneinander und speichert sie in einer Datei: als **Dual-PNG-Icon** mit 24 Bit Farbtiefe und Transparenz, als **GlowIcon** oder als **SmartIcon**.
+
+![Das Hauptfenster](screenshots/amigaos3_de.png)
+
+## Funktionen
+
+- Bildgröße von 1 bis 256 Pixel, mit fertigen Zeichnungen für den Anfang
+- Stift, weicher Pinsel, Spray, Füllen, Linie, Kurve, Formen, Verläufe, Text, Spiegeln
+- Farbe und Alphakanal zusammen oder getrennt zeichnen, weiche Kanten nach Zahlen
+- Auswahl als Rahmen, mit Lasso oder Zauberstab; frei skalieren und drehen
+- Das aktive Bild mit einem Klick: Leuchten, Dunkles Leuchten, Dunkler, Heller und mehr
+- 28 fertige Teile, Schatten, Kontur, Farbänderungen
+- Öffnet PNG- und Dual-PNG-Icons, Icons von AmigaOS 4, SmartIcons, GlowIcons, NewIcons und ältere
+- Importiert jedes Bildformat, für das es einen Datatype gibt
+- Eigenes Dateifenster, das die Icons mit ihren Bildern zeigt
+- Setzt neue Bilder in ein vorhandenes Icon ein, die Merkmale bleiben
+- ARexx-Port
+- Deutsch, Englisch und Türkisch; weitere Sprachen lassen sich mit einem Katalog ergänzen
+
+## Bildschirmfotos
+
+| AmigaOS 4 | MorphOS |
+|---|---|
+| ![AmigaOS 4](screenshots/amigaos4.png) | ![MorphOS](screenshots/morphos.png) |
+
+| Das Dateifenster | Fertige Teile |
+|---|---|
+| ![Das Dateifenster](docs/Images/de_files.png) | ![Fertige Teile](docs/Images/de_parts.png) |
+
+## Download
+
+| System | Paket | Benötigt |
+|---|---|---|
+| AmigaOS 3 | [PNGIconEditor.lha](https://aminet.net/package/gfx/edit/PNGIconEditor) (Aminet) | 68020, AmigaOS 3.0, ein Bildschirm mit mindestens 15 Bit Farbtiefe |
+| AmigaOS 4 | [PNGIconEditor_OS4.lha](https://aminet.net/package/gfx/edit/PNGIconEditor_OS4) (Aminet) | AmigaOS 4.1 |
+| MorphOS | [PNGIconEditor_MorphOS.lha](https://aminet.net/package/gfx/edit/PNGIconEditor_MorphOS) (Aminet) | MorphOS 3 |
+
+Damit die Workbench unter AmigaOS 3 PNG-Icons zeigt, braucht sie eine `icon.library`, die das unterstützt, z. B. die von Peter Keunecke.
+
+## Icon-Paket
+
+**PNGIconPack** enthält 114 Icons für die Workbench: Schubladen, Laufwerke, Programme, Einstellungen und Dateien, jedes als Dual-PNG-Icon und als GlowIcon. Dazu kommen 40 Icons, die testen, wie eine `icon.library` Transparenz darstellt. Die Icons wurden mit Hilfe von KI erstellt und dürfen beliebig benutzt und verändert werden. Mehr steht in der [Readme-Datei](aminet/PNGIconPack.readme) (englisch).
+
+![PNGIconPack](screenshots/iconpack.png)
+
+## Dokumentation
+
+- Anleitung: [English](docs/manual_en.md), [Türkçe](docs/manual_tr.md), [Deutsch](docs/manual_de.md)
+- Readme-Dateien der Pakete: [AmigaOS 3](aminet/PNGIconEditor.readme), [AmigaOS 4](aminet/PNGIconEditor_OS4.readme), [MorphOS](aminet/PNGIconEditor_MorphOS.readme), [PNGIconPack](aminet/PNGIconPack.readme)
+
+Dieses Repository enthält die Dokumentation und die Bilder, nicht den Quellcode.
+
+(c) 2026 Serkan Dursun. Das Programm wird ohne jede Gewährleistung bereitgestellt. Die Lizenzen der benutzten Teile stehen in der [Anleitung](docs/manual_de.md#lizenzen).
