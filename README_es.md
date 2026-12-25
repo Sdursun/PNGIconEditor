@@ -15,6 +15,10 @@ En Workbench un icono tiene dos imágenes: una se muestra normalmente y la otra 
 - Color y canal alfa dibujados juntos o por separado, bordes suaves con valores exactos
 - Selección con marco, lazo o varita mágica; se puede escalar y girar libremente
 - La imagen activa con un solo clic: Brillo, Brillo oscuro, Oscurecer, Aclarar y más
+- Hasta 12 capas por imagen, guardadas en un archivo de trabajo junto al icono: una insignia, una sombra o un texto se pueden mover después
+- Todos los pasos como imágenes pequeñas para volver a cualquiera de ellos
+- Muestra cómo se ve el icono en cada formato en el Workbench antes de guardarlo
+- Se puede reducir a un icono en el Workbench
 - 28 piezas preparadas, sombra, contorno, cambios de color
 - Abre iconos PNG y PNG dobles, iconos de AmigaOS 4, SmartIcons, GlowIcons, NewIcons y otros más antiguos
 - Importa cualquier formato de imagen que tenga un datatype
@@ -32,6 +36,10 @@ En Workbench un icono tiene dos imágenes: una se muestra normalmente y la otra 
 | La ventana de archivos | Piezas preparadas |
 |---|---|
 | ![La ventana de archivos](docs/Images/es_files.png) | ![Piezas preparadas](docs/Images/es_parts.png) |
+
+| Capas | En el Workbench |
+|---|---|
+| ![Capas](docs/Images/es_layers.png) | ![En el Workbench](docs/Images/es_desk.png) |
 
 ## Descarga
 

@@ -2,7 +2,7 @@ Short:        Icon editor for 24 bit icons
 Author:       Serkan Dursun
 Uploader:     Serkan Dursun
 Type:         gfx/edit
-Version:      1.9
+Version:      1.10
 Architecture: ppc-amigaos >= 4.1.0
 
 PNGIconEditor draws both images of an icon, Normal and Selected, and saves
@@ -20,6 +20,8 @@ SmartIcon with up to 256 colors.
   and shows the alpha as gray; opacity and soft edges by numbers; alpha
   saved and loaded as a gray PNG
 - selection as a frame, with lasso or magic wand; scale and turn it freely
+- up to 12 layers for each image: a badge, a shadow or a text stays movable;
+  a work file next to the icon keeps them
 - 28 ready parts (arrows, signs...), and your own ones
 - text in any TrueType or OpenType font, shadow, outline, color changes
 - opens AmigaOS 4, PNG and dual PNG icons, and older icons
@@ -28,6 +30,10 @@ SmartIcon with up to 256 colors.
   small or large
 - palettes in .hex and .gpl format
 - puts new pictures into an icon that exists, its tool types stay
+- shows how the icon looks in every format on your Workbench wallpaper,
+  or on the real Workbench, before you save it
+- all steps as pictures to go back to, matching colors, alignment
+- iconifies to an icon on the Workbench
 - ARexx port
 - runs in a window on Workbench or on its own screen
 - English, German, Spanish and Turkish, with an illustrated manual in

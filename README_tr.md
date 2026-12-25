@@ -15,6 +15,10 @@ Workbench'te bir ikonun iki resmi vardır: biri normalde, diğeri ikon seçiliyk
 - Renk ve alfa kanalını birlikte ya da ayrı ayrı çizme, sayıyla yumuşak kenar
 - Çerçeve, kement ya da sihirli değnekle seçim; serbestçe ölçekleme ve döndürme
 - Seçili resmi tek tıkla üretme: Parıltı, Koyu Parıltı, Koyulaştır, Aydınlat ve diğerleri
+- Her resim için 12 katmana kadar; katmanlar ikonun yanındaki çalışma dosyasında durur, rozet, gölge ya da yazı sonradan taşınabilir
+- Bütün adımlar küçük resim olarak görünür, istenen adıma dönülür
+- İkonun her biçimde Workbench'te nasıl duracağını kaydetmeden gösterir
+- Workbench'te simge durumuna küçülür
 - 28 hazır parça, gölge, kontur, renk ayarları
 - PNG ve ikili PNG ikonları, AmigaOS 4 ikonlarını, SmartIcon, GlowIcon, NewIcon ve daha eskilerini açar
 - Datatype'ı olan her resim biçimini içe aktarır
@@ -32,6 +36,10 @@ Workbench'te bir ikonun iki resmi vardır: biri normalde, diğeri ikon seçiliyk
 | Dosya penceresi | Hazır parçalar |
 |---|---|
 | ![Dosya penceresi](docs/Images/tr_files.png) | ![Hazır parçalar](docs/Images/tr_parts.png) |
+
+| Katmanlar | Workbench'te görünüm |
+|---|---|
+| ![Katmanlar](docs/Images/tr_layers.png) | ![Workbench'te görünüm](docs/Images/tr_desk.png) |
 
 ## İndirme
 

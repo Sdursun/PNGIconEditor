@@ -1,4 +1,4 @@
-# PNGIconEditor 1.9
+# PNGIconEditor 1.10
 
 Editor de iconos PNG dobles, para AmigaOS 3. (c) 2026 Serkan Dursun
 
@@ -27,6 +27,9 @@ Ambos estados tienen siempre el mismo tamaño, de 1 a 256 píxeles. En Workbench
 - Los botones y la lista de la izquierda cambian el tamaño. Si ya hay un dibujo, el programa pregunta: **Escala suave**, **Escala nítida** o **Recortar**, que también puede ampliar el lienzo.
 - La rueda del ratón, `+` y `-` cambian el zoom. El botón central del ratón mueve la vista. `F` ajusta el lienzo a la ventana.
 - `F10` o **Enfocar** deja solo el lienzo.
+- **Historial** (`Y`) muestra todos los pasos como imágenes pequeñas. Un clic vuelve a uno de ellos, o avanza de nuevo: nada se pierde hasta que dibujes algo nuevo.
+
+![La ventana Historial](Images/es_history.png)
 - El ajedrezado muestra las partes transparentes; no se guarda.
 
 ## Herramientas
@@ -64,6 +67,9 @@ El panel situado bajo las herramientas tiene las opciones de la que está elegid
 - También se puede escribir en la casilla un valor como `#306082`.
 - **Cambiar** sustituye en la imagen el segundo color por el primero.
 - **Icono** hace la paleta con los colores del icono. **Cargar** lee paletas `.hex` (Lospec) y `.gpl` (GIMP).
+- **Otro...** (Amiga derecha M) mezcla un color. La fila de abajo muestra los que combinan con él: tonos más oscuros y más claros, sus vecinos en el círculo cromático, los dos a un tercio y el opuesto. Un clic toma uno, **Añadir** los pone todos en la paleta y un clic en **Antes** vuelve atrás.
+
+![La ventana Otro color](Images/es_mixer.png)
 
 ## Alfa
 
@@ -95,6 +101,7 @@ La opacidad de un píxel es su valor alfa. Con **Usar**, en el panel Colores, se
 - Arrastra dentro de la selección para moverla; las flechas la mueven un píxel.
 - Copiar, Cortar, Pegar, Voltear, Girar, Color y Sombra / Contorno cambian la selección, o toda la imagen si no hay ninguna.
 - Esc quita la selección.
+- **Centrar** pone el dibujo, o lo seleccionado, en el centro del lienzo. **Alinear**, en el menú Edición, también lo lleva a un borde. Los píxeles vacíos alrededor del dibujo no cuentan.
 
 ![Los tiradores de una selección](Images/es_handles.png)
 
@@ -115,6 +122,30 @@ Con la herramienta **Selección** aparecen tiradores. Los blancos cambian el tam
 - **Guardar la selección** añade una pieza tuya. Cada PNG que pongas en el cajón `Parts` aparece también en la lista.
 
 > Una pieza se pone solo en el estado abierto. Para tenerla en ambos, termina primero la imagen normal y crea después la activa a partir de ella.
+
+## Capas
+
+![El panel Capas](Images/es_layers.png)
+
+Con las capas, las partes de un icono quedan separadas: el cajón, un signo encima, su sombra, un texto. Cada una se puede mover, cambiar u ocultar después, sin dejar un hueco en lo que hay debajo. El panel está en la pestaña **Capas**, junto a la vista previa. Normal y Activo tienen sus propias capas, hasta 12 cada uno.
+
+- Un clic elige una capa: las herramientas dibujan solo en ella, y Color, Sombra, Opacidad y las demás funciones cambian solo esa capa.
+- Un segundo clic selecciona su contenido. Después arrástralo, o escálalo y gíralo con los tiradores.
+- La casilla delante del nombre oculta la capa y la vuelve a mostrar.
+- La primera capa de la lista queda delante. Los botones crean una capa nueva (`N`), la duplican, la eliminan, la suben, la bajan y la combinan con la inferior.
+- **Opacidad** debilita toda la capa. El dibujo en sí no cambia.
+- El texto, las piezas, lo que pegas y las sombras reciben su propia capa. Si no lo quieres, desactívalo en el menú **Capa**. Allí están también **Cambiar nombre** y **Combinar todas**.
+
+> **Normal → Activo** copia también las capas. Un efecto crea la imagen activa a partir de todas las capas visibles y la pone en una sola.
+
+Un archivo de icono no tiene capas, solo la imagen acabada. La primera vez que guardas un dibujo con capas, el programa pregunta:
+
+- **Guardar ambos** escribe el icono y, a su lado, un archivo de trabajo: `Test.info` y `Test.pie`. A partir de entonces, **Guardar** escribe los dos.
+- **Solo el icono** escribe la imagen acabada. Las capas se pierden al cerrar el dibujo.
+
+Si abres un icono que tiene un archivo de trabajo, el programa pregunta si quieres las capas. Para usar el icono o dárselo a otra persona basta el archivo `.info`.
+
+> Si combinas las capas y guardas, el archivo de trabajo también queda con una sola capa.
 
 ## Normal y Activo
 
@@ -142,6 +173,19 @@ Con la herramienta **Selección** aparecen tiradores. Los blancos cambian el tam
 | GlowIcon | Más oscuro, con anillos duros en blanco, amarillo y oro, como en los iconos de AmigaOS 3.5 |
 
 > El efecto sustituye la imagen activa. Si la habías dibujado a mano, **Deshacer** la recupera.
+
+## En Workbench
+
+![La ventana En Workbench](Images/es_desk.png)
+
+**En Workbench...** (`S`) muestra cómo se verá de verdad el icono: junto a los iconos de tu disco de sistema y sobre tu fondo de Workbench. Así ves antes de guardar qué hace cada formato con el dibujo.
+
+- **PNG doble** conserva todos los colores y los bordes suaves.
+- **SmartIcon** y **GlowIcon** tienen como máximo 256 colores; un GlowIcon tiene bordes duros.
+- **Smart, 256 colores** es el SmartIcon en una pantalla o con una icon.library sin transparencia: los bordes suaves se vuelven grises.
+- Un clic en un icono muestra su estado Activo. **El doble de grande** muestra mejor los bordes.
+
+**Mostrar en el Workbench real** oculta la ventana y pone allí los iconos. Haz clic en ellos, muévelos; un doble clic en uno devuelve el programa. No se guardan en ninguna parte.
 
 ## Texto
 
@@ -224,6 +268,10 @@ Las preferencias están en el archivo `PNGIconEditor.prefs`, junto al programa.
 
 El español viene con el programa como catálogo: aparece con **Sistema** si es el idioma elegido en las preferencias Locale. Los otros idiomas son inglés, turco y alemán. Se pueden añadir más, véase `ReadMe` en el cajón `Catalogs`.
 
+## Minimizar a un icono
+
+Amiga derecha J o **Minimizar a un icono** en el menú Proyecto convierte el programa en un icono de Workbench, para dejar sitio a otras ventanas. Un doble clic en el icono lo recupera con el dibujo y todos los pasos de deshacer. Un archivo que se suelta encima se abre. Si el programa tiene pantalla propia, esta se cierra mientras tanto. En AmigaOS 3 la barra de título tiene también un botón para ello.
+
 ## Teclas
 
 Las teclas de las herramientas están en la tabla de [Herramientas](#herramientas).
@@ -235,6 +283,9 @@ Las teclas de las herramientas están en la tabla de [Herramientas](#herramienta
 | `F` | Ajustar a la ventana |
 | `#` | Cuadrícula de píxeles |
 | `H` | Ver alfa |
+| `S` | En Workbench |
+| `Y` | Historial |
+| `N` | Capa nueva |
 | `J` | Usar todo, solo color, solo alfa |
 | `[` `]` | Pincel más pequeño, más grande |
 | `X` | Intercambiar los dos colores |
@@ -257,6 +308,7 @@ Con Amiga derecha o Ctrl:
 | `B` `T` | Insertar una pieza, Probar clic |
 | `M` `P` | Mezclar un color, Preferencias |
 | `H` `K` `G` | Ayuda, atajos, este manual |
+| `J` | Minimizar a un icono |
 | `Q` | Salir |
 
 En este manual, las flechas y la rueda desplazan el texto, Espacio avanza una página y Esc lo cierra.
@@ -295,12 +347,15 @@ Las coordenadas empiezan en 0,0, en la esquina superior izquierda. Los valores e
 | `SELECT x y ancho alto`, `SELECT ALL\|NONE`, `WAND x y` | Seleccionan |
 | `MOVE x y`, `CUT`, `COPY`, `PASTE`, `CLEAR` | Trabajan con la selección |
 | `FLIP H\|V`, `ROTATE grados [ancho%] [alto%]` | Voltear, girar, escalar |
+| `ALIGN LEFT\|CENTER\|RIGHT TOP\|MIDDLE\|BOTTOM` | Alinea el dibujo o la selección; una palabra o las dos |
 | `ADJUST tono [saturación] [brillo] [contraste]` | Cambia los colores |
 | `OPACITY porcentaje [borde suave] [HARD]` | Cambia la opacidad, de 0 a 200 por ciento; borde suave de 0 a 16 |
 | `SHADOW` | Con los valores de la ventana Sombra / Contorno |
 | `PART nombre [tamaño]` | Una imagen del cajón Parts |
+| `LAYER ...` | Trabaja con las capas: `NEW [nombre]`, `COPY`, `DELETE`, `UP`, `DOWN`, `MERGE`, `FLATTEN`, `NAME nombre`, `OPACITY porcentaje`; `SELECT`, `SHOW`, `HIDE` con un número, 1 es la inferior. `KEEP`: al guardar se escribe también el archivo de trabajo. Un script solo recibe una capa nueva con `LAYER NEW` |
 | `UNDO`, `REDO`, `TOFRONT`, `QUIT` | |
-| `GET valor` | VERSION, FILE, WIDTH, HEIGHT, STATE, CHANGED, TYPE, STACK, DEFTOOL, TOOLTYPES, COLOR, COLOR2, BRUSH, SELECTION, ERROR |
+| `ICONIFY` | Convierte la ventana en un icono, cualquier otra orden la recupera |
+| `GET valor` | VERSION, FILE, WIDTH, HEIGHT, STATE, CHANGED, TYPE, STACK, DEFTOOL, TOOLTYPES, COLOR, COLOR2, BRUSH, SELECTION, LAYERS, LAYER, ERROR |
 | `SET TYPE\|STACK\|DEFTOOL\|TOOLTYPES valor` | Las líneas de los tipos de herramienta se separan con `'0A'x` |
 
 RC es 0, o 5 si no hay nada que devolver, 10 si la orden ha fallado y 20 si es desconocida. `GET ERROR` da el motivo. Las órdenes nunca preguntan: para sustituir un archivo o perder cambios, añade `FORCE` al final de la orden.

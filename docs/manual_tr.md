@@ -1,4 +1,4 @@
-# PNGIconEditor 1.9
+# PNGIconEditor 1.10
 
 AmigaOS 3 için ikili PNG ikon düzenleyici. (c) 2026 Serkan Dursun
 
@@ -27,6 +27,9 @@ Solda boy ve araçlar, ortada tuval, sağda önizleme ve renkler, altta ikonun i
 - Soldaki düğmeler ve liste boyu değiştirir. Çizim varken program sorar: **Yumuşak** ya da **Keskin** ölçekle, veya **Kırp / Genişlet**.
 - Fare tekerleği, `+` ve `-` yakınlaştırır. Orta fare düğmesi görünümü taşır. `F` tuvali pencereye sığdırır.
 - `F10` ya da **Odak** yalnız tuvali bırakır.
+- **Geçmiş** (`Y`) bütün adımları küçük resimler olarak gösterir. Tıklayınca o adıma dönersin, sonra yine ileri gidebilirsin: yeni bir şey çizene kadar hiçbir adım kaybolmaz.
+
+![Geçmiş penceresi](Images/tr_history.png)
 - Damalı zemin saydam yerleri gösterir; ikona yazılmaz.
 
 ## Araçlar
@@ -64,6 +67,9 @@ Seçilen aracın ayarları, araçların altındaki panelde çıkar.
 - Kutuya `#306082` gibi bir değer de yazabilirsin.
 - **Değiştir**, resimdeki ikinci rengi birinciyle değiştirir.
 - **İkon**, paleti açık ikonun renklerinden yapar. **Yükle**, `.hex` (Lospec) ve `.gpl` (GIMP) paletlerini okur.
+- **Özel...** (sağ Amiga M) renk karıştırır. Alttaki sıra o renge uyanları gösterir: koyu ve açık tonlar, renk çemberindeki komşuları, üçte bir uzaktaki ikisi ve karşıt renk. Tıklayınca o rengi alırsın, **Palete** hepsini palete koyar, **Eski** renge tıklamak geri döner.
+
+![Özel Renk penceresi](Images/tr_mixer.png)
 
 ## Alfa
 
@@ -95,6 +101,7 @@ Proje menüsündeki **Alfa Dışa Aktar**, açık durumun opaklığını gri bir
 - Taşımak için seçimin içinden sürükle; ok tuşları bir piksel kaydırır.
 - Kopyala, Kes, Yapıştır, Çevir, Döndür, Renk ve Gölge / Kontur seçimi değiştirir. Seçim yoksa bütün resmi değiştirirler.
 - Esc seçimi bitirir.
+- **Ortala** çizimi ya da seçili olanı tuvalin ortasına koyar. Düzen menüsündeki **Hizala** bir kenara da yaslar. Çizimin çevresindeki boş pikseller sayılmaz.
 
 ![Seçimin tutamaçları](Images/tr_handles.png)
 
@@ -115,6 +122,30 @@ Aynı işi sayılarla yapmak için **Döndür / Ölçekle** (sağ Amiga U):
 - **Seçimi parça olarak sakla** kendi parçanı ekler. `Parts` çekmecesine koyduğun her PNG de listeye girer.
 
 > Parça yalnız açık olan duruma gelir. İki durumda da istiyorsan önce normal resmi bitir, sonra Seçiliyi ondan üret.
+
+## Katmanlar
+
+![Katmanlar paneli](Images/tr_layers.png)
+
+Katmanlarla ikonun parçaları birbirinden ayrı durur: çekmece, üstündeki işaret, gölgesi, bir yazı. Her birini sonradan taşır, değiştirir ya da gizlersin; altındaki resimde delik kalmaz. Panel, **Canlı Önizleme**'nin yanındaki **Katmanlar** sekmesindedir. Normal ve Seçili durumların katmanları ayrıdır, her birinde en çok 12 tane olur.
+
+- Bir katmana tıklayınca o seçilir: araçlar yalnız orada çizer; Renk, Gölge, Opaklık ve ötekiler yalnız o katmanı değiştirir.
+- İkinci tıklama üstündekini seçer. Sonra sürükle ya da tutamaçlarla boyutla ve döndür.
+- Adın önündeki kutu katmanı gizler ve yeniden gösterir.
+- Listede en üstteki katman en önde durur. Düğmeler yeni katman açar (`N`), çoğaltır, siler, yukarı ve aşağı taşır, alttakiyle birleştirir.
+- **Opaklık** bütün katmanı zayıflatır. Çizimin kendisi değişmez.
+- Yazı, parça, yapıştırdığın resim ve gölge kendi katmanına gelir. İstemezsen **Katman** menüsünden kapat. **Yeniden Adlandır** ve **Hepsini Birleştir** de o menüdedir.
+
+> **Normal → Seçili** katmanları da kopyalar. Bir etki ise Seçili resmi görünen bütün katmanlardan üretir ve tek katmana koyar.
+
+İkon dosyasında katman olmaz, yalnız bitmiş resim olur. Katmanlı bir çizimi ilk kez kaydederken program sorar:
+
+- **İkisini kaydet** ikonu ve yanına bir çalışma dosyası yazar: `Test.info` ve `Test.pie`. Ondan sonra **Kaydet** ikisini birden yazar.
+- **Yalnız ikonu** bitmiş resmi yazar. Çizimi kapatınca katmanlar kaybolur.
+
+Çalışma dosyası olan bir ikonu açarken program katmanları isteyip istemediğini sorar. İkonu kullanmak ya da başkasına vermek için yalnız `.info` yeter.
+
+> Katmanları birleştirip kaydedersen çalışma dosyasında da tek katman kalır.
 
 ## Normal ve Seçili
 
@@ -142,6 +173,19 @@ Aynı işi sayılarla yapmak için **Döndür / Ölçekle** (sağ Amiga U):
 | GlowIcon | Koyulaşır; çevresinde beyaz, sarı ve altın rengi sert halkalar, AmigaOS 3.5 ikonlarındaki gibi |
 
 > Etki Seçili resmin yerine geçer. Elle çizdiğin bir Seçili varsa **Geri Al** onu geri getirir.
+
+## Workbench'te görünüm
+
+![Workbench'te Görünüm penceresi](Images/tr_desk.png)
+
+**Workbench'te Gör...** (`S`) ikonun gerçekte nasıl görüneceğini gösterir: sistem diskindeki ikonların yanında, arkasında kendi Workbench duvar kâğıdınla. Böylece her biçimin çizimi nasıl değiştirdiğini kaydetmeden görürsün.
+
+- **İkili PNG** bütün renkleri ve yumuşak kenarları korur.
+- **SmartIcon** ve **GlowIcon** en çok 256 renklidir; GlowIcon'un kenarları serttir.
+- **Smart, 256 renk**, SmartIcon'un saydamlık bilmeyen bir ekranda ya da icon.library ile görünüşüdür: yumuşak kenarlar gri olur.
+- Bir ikona tıklayınca Seçili hâli görünür. **İki kat büyük** kenarları daha iyi gösterir.
+
+**Gerçek Workbench'te göster** pencereyi gizler ve ikonları oraya koyar. Onlara tıkla, sürükle; birine çift tıklayınca program geri gelir. Hiçbir yere kaydedilmezler.
 
 ## Yazı
 
@@ -224,6 +268,10 @@ Ayarlar programın yanındaki `PNGIconEditor.prefs` dosyasındadır.
 
 Dil İngilizce, Türkçe ya da Almancadır. **System**, Locale ayarındaki dili alır, bu İspanyolca da olabilir: kataloğu ve kılavuzu programla gelir. Başka diller de eklenebilir, `Catalogs` çekmecesindeki `ReadMe` dosyasına bak.
 
+## Simge durumuna küçültme
+
+Sağ Amiga J ya da Proje menüsündeki **Simge Durumuna Küçült**, programı Workbench'te bir simgeye çevirir, böylece öteki pencerelere yer açılır. Simgeye çift tıklayınca çizim ve bütün geri alma adımlarıyla geri gelir. Üstüne bırakılan dosya açılır. Program kendi ekranındaysa o ekran bu sırada kapanır. AmigaOS 3'te başlık çubuğunda da bunun düğmesi vardır.
+
 ## Tuşlar
 
 Araçların tuşları [Araçlar](#araçlar) bölümündeki tabloda.
@@ -235,6 +283,9 @@ Araçların tuşları [Araçlar](#araçlar) bölümündeki tabloda.
 | `F` | Pencereye sığdır |
 | `#` | Piksel ızgarası |
 | `H` | Alfayı göster |
+| `S` | Workbench'te Gör |
+| `Y` | Geçmiş |
+| `N` | Yeni katman |
 | `J` | Hepsini, yalnız rengi, yalnız alfayı çiz |
 | `[` `]` | Fırçayı küçült, büyüt |
 | `X` | İki rengi takas et |
@@ -257,6 +308,7 @@ Sağ Amiga ya da Ctrl ile:
 | `B` `T` | Parça ekle, Tıklama Testi |
 | `M` `P` | Renk karıştır, Ayarlar |
 | `H` `K` `G` | Yardım, kısayollar, bu kılavuz |
+| `J` | Simge durumuna küçült |
 | `Q` | Çıkış |
 
 Bu kılavuzda: ok tuşları ve tekerlek kaydırır, boşluk bir sayfa ilerler, Esc kapatır.
@@ -295,12 +347,15 @@ Koordinatlar sol üst köşede 0,0 ile başlar. Köşeli ayraçtaki değerler ya
 | `SELECT x y en boy`, `SELECT ALL\|NONE`, `WAND x y` | Seçer |
 | `MOVE x y`, `CUT`, `COPY`, `PASTE`, `CLEAR` | Seçimle çalışır |
 | `FLIP H\|V`, `ROTATE derece [en%] [boy%]` | Çevirir, döndürür, ölçekler |
+| `ALIGN LEFT\|CENTER\|RIGHT TOP\|MIDDLE\|BOTTOM` | Çizimi ya da seçimi hizalar; tek sözcük ya da ikisi birden |
 | `ADJUST ton [doygunluk] [parlaklık] [karşıtlık]` | Renk ayarı |
 | `OPACITY yüzde [yumuşak kenar] [HARD]` | Opaklığı değiştirir, yüzde 0 ile 200, yumuşak kenar 0 ile 16 arası |
 | `SHADOW` | Gölge / Kontur penceresindeki değerlerle |
 | `PART ad [boy]` | Parts çekmecesindeki bir resim |
+| `LAYER ...` | Katmanlarla çalışır: `NEW [ad]`, `COPY`, `DELETE`, `UP`, `DOWN`, `MERGE`, `FLATTEN`, `NAME ad`, `OPACITY yüzde`; `SELECT`, `SHOW`, `HIDE` bir numarayla, 1 en alttakidir. `KEEP`: kaydetme çalışma dosyasını da yazar. Betikte yeni katman yalnız `LAYER NEW` ile açılır |
 | `UNDO`, `REDO`, `TOFRONT`, `QUIT` | |
-| `GET değer` | VERSION, FILE, WIDTH, HEIGHT, STATE, CHANGED, TYPE, STACK, DEFTOOL, TOOLTYPES, COLOR, COLOR2, BRUSH, SELECTION, ERROR |
+| `ICONIFY` | Pencereyi simge durumuna küçültür, başka her komut geri getirir |
+| `GET değer` | VERSION, FILE, WIDTH, HEIGHT, STATE, CHANGED, TYPE, STACK, DEFTOOL, TOOLTYPES, COLOR, COLOR2, BRUSH, SELECTION, LAYERS, LAYER, ERROR |
 | `SET TYPE\|STACK\|DEFTOOL\|TOOLTYPES değer` | Araç türlerinde satırlar `'0A'x` ile ayrılır |
 
 RC 0'dır; verecek bir şey yoksa 5, komut başarısızsa 10, bilinmiyorsa 20 olur. Nedenini `GET ERROR` verir. Komutlar soru sormaz: bir dosyanın yerine yazmak ya da değişiklikleri atmak için komutun sonuna `FORCE` ekle.

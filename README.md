@@ -15,6 +15,10 @@ On Workbench an icon has two pictures: one is shown normally, the other while th
 - Color and alpha channel drawn together or separately, soft edges by numbers
 - Selection as a frame, with lasso or magic wand; scale and turn it freely
 - The selected picture made with one click: Glow, Dark Glow, Darken, Brighten and more
+- Up to 12 layers for each picture, kept in a work file next to the icon: a badge, a shadow or a text stays movable
+- All steps as small pictures to go back to
+- Shows how the icon looks in every format on your Workbench, before you save it
+- Iconifies to an icon on the Workbench
 - 28 ready parts, shadow, outline, color changes
 - Opens PNG and dual PNG icons, icons of AmigaOS 4, SmartIcons, GlowIcons, NewIcons and older ones
 - Imports every picture format with a datatype
@@ -32,6 +36,10 @@ On Workbench an icon has two pictures: one is shown normally, the other while th
 | The file window | Ready parts |
 |---|---|
 | ![The file window](docs/Images/en_files.png) | ![Ready parts](docs/Images/en_parts.png) |
+
+| Layers | On the Workbench |
+|---|---|
+| ![Layers](docs/Images/en_layers.png) | ![On the Workbench](docs/Images/en_desk.png) |
 
 ## Download
 

@@ -1,4 +1,4 @@
-# PNGIconEditor 1.9
+# PNGIconEditor 1.10
 
 Editor für Dual-PNG-Icons, für AmigaOS 3. (c) 2026 Serkan Dursun
 
@@ -27,6 +27,9 @@ Beide Zustände sind immer gleich groß, 1 bis 256 Pixel. Auf der Workbench sind
 - Die Knöpfe und die Liste links ändern die Größe. Ist schon etwas gezeichnet, fragt das Programm: **weich** oder **hart skalieren** oder **zuschneiden**.
 - Das Mausrad, `+` und `-` zoomen. Die mittlere Maustaste bewegt die Ansicht. `F` passt die Zeichenfläche in das Fenster ein.
 - `F10` oder **Fokus** lässt nur die Zeichenfläche übrig.
+- **Protokoll** (`Y`) zeigt alle Schritte als kleine Bilder. Ein Klick geht zu einem zurück oder wieder vor: bis zum nächsten Zeichnen geht nichts verloren.
+
+![Das Fenster Protokoll](Images/de_history.png)
 - Das Schachbrettmuster zeigt durchsichtige Stellen; es wird nicht gespeichert.
 
 ## Werkzeuge
@@ -64,6 +67,9 @@ Das Feld unter den Werkzeugen enthält die Optionen des gewählten Werkzeugs.
 - In das Feld lässt sich auch ein Wert wie `#306082` eintippen.
 - **Ersetzen** macht im Bild aus der zweiten Farbe die erste.
 - **Icon** macht die Palette aus den Farben des Icons. **Laden** liest Paletten in den Formaten `.hex` (Lospec) und `.gpl` (GIMP).
+- **Eigene...** (rechte Amiga-Taste M) mischt eine Farbe. Die Reihe darunter zeigt, was zu ihr passt: dunklere und hellere Töne, die Nachbarn im Farbkreis, die beiden im Abstand von einem Drittel und die Gegenfarbe. Ein Klick übernimmt eine, **Alle dazu** legt sie in die Palette, ein Klick auf **Alt** geht zurück.
+
+![Das Fenster Eigene Farbe](Images/de_mixer.png)
 
 ## Alpha
 
@@ -95,6 +101,7 @@ Die Deckkraft eines Pixels ist sein Alphawert. Mit **Ziel** im Feld Farben läss
 - Ziehen innerhalb der Auswahl bewegt sie; die Pfeiltasten bewegen sie um ein Pixel.
 - Kopieren, Schneiden, Einfügen, Spiegeln, Drehen, Farbe und Schatten / Kontur ändern die Auswahl, ohne Auswahl das ganze Bild.
 - Esc hebt die Auswahl auf.
+- **Zentrieren** setzt die Zeichnung oder die Auswahl in die Mitte der Zeichenfläche. **Ausrichten** im Menü Bearbeiten setzt sie auch an einen Rand. Leere Pixel rund um die Zeichnung zählen nicht.
 
 ![Die Griffe einer Auswahl](Images/de_handles.png)
 
@@ -115,6 +122,30 @@ Mit dem Werkzeug **Auswahl** hat sie Griffe. Die weißen skalieren sie, mit Shif
 - **Auswahl als Teil speichern** fügt eigene hinzu. Auch jedes PNG in der Schublade `Parts` steht in der Liste.
 
 > Ein Teil kommt nur in den offenen Zustand. Soll es in beiden sein, zuerst das normale Bild fertig machen und dann das aktive daraus erzeugen.
+
+## Ebenen
+
+![Das Feld Ebenen](Images/de_layers.png)
+
+Mit Ebenen bleiben die Teile eines Icons getrennt: die Schublade, ein Zeichen darauf, sein Schatten, ein Text. Jeder Teil lässt sich später bewegen, ändern oder verbergen, ohne ein Loch in dem zu lassen, was darunter liegt. Das Feld liegt hinter dem Reiter **Ebenen** neben **Live-Vorschau**. Normal und Aktiv haben eigene Ebenen, jeweils bis zu 12.
+
+- Ein Klick wählt eine Ebene: die Werkzeuge zeichnen nur dort, und Farbe, Schatten, Deckkraft und die anderen ändern nur diese Ebene.
+- Ein zweiter Klick wählt ihren Inhalt aus. Er lässt sich dann ziehen oder mit den Griffen skalieren und drehen.
+- Das Kästchen vor dem Namen verbirgt die Ebene und zeigt sie wieder.
+- Die oberste Ebene der Liste liegt vorn. Die Knöpfe erzeugen eine neue Ebene (`N`), duplizieren und löschen sie, schieben sie nach oben und unten und verschmelzen sie mit der unteren.
+- **Deckkraft** macht die ganze Ebene schwächer. Die Zeichnung selbst ändert sich nicht.
+- Text, Teile, Eingefügtes und Schatten bekommen eine eigene Ebene. Das lässt sich im Menü **Ebene** abschalten. Dort sind auch **Umbenennen** und **Alle verschmelzen**.
+
+> **Normal → Aktiv** kopiert auch die Ebenen. Ein Effekt macht das aktive Bild aus allen sichtbaren Ebenen und legt es auf eine einzige.
+
+Eine Icon-Datei hat keine Ebenen, nur das fertige Bild. Wird eine Zeichnung mit Ebenen zum ersten Mal gespeichert, fragt das Programm:
+
+- **Beide speichern** schreibt das Icon und daneben eine Arbeitsdatei: `Test.info` und `Test.pie`. Von da an schreibt **Speichern** beide.
+- **Nur das Icon** schreibt das fertige Bild. Die Ebenen gehen verloren, wenn die Zeichnung geschlossen wird.
+
+Beim Öffnen eines Icons mit Arbeitsdatei fragt das Programm, ob die Ebenen gewünscht sind. Zum Benutzen oder Weitergeben des Icons genügt die Datei `.info`.
+
+> Wer die Ebenen verschmilzt und speichert, hat auch in der Arbeitsdatei nur noch eine Ebene.
 
 ## Normal und Aktiv
 
@@ -142,6 +173,19 @@ Mit dem Werkzeug **Auswahl** hat sie Griffe. Die weißen skalieren sie, mit Shif
 | GlowIcon | Dunkler, mit harten Ringen in Weiß, Gelb und Gold wie bei den Icons von AmigaOS 3.5 |
 
 > Der Effekt ersetzt das aktive Bild. War es von Hand gezeichnet, bringt **Rückgängig** es zurück.
+
+## Auf der Workbench
+
+![Das Fenster Auf der Workbench](Images/de_desk.png)
+
+**Auf der Workbench...** (`S`) zeigt, wie das Icon wirklich aussehen wird: neben Icons der Systemplatte und vor dem eigenen Hintergrundbild. So ist schon vor dem Speichern zu sehen, was jedes Format aus der Zeichnung macht.
+
+- **Dual-PNG** hat alle Farben und weiche Kanten.
+- **SmartIcon** und **GlowIcon** haben höchstens 256 Farben; ein GlowIcon hat harte Kanten.
+- **Smart, 256 Farben** ist das SmartIcon auf einem Bildschirm oder mit einer icon.library ohne Transparenz: weiche Kanten werden grau.
+- Ein Klick auf ein Icon zeigt den Zustand Aktiv. **Doppelt so groß** zeigt die Kanten besser.
+
+**Auf der echten Workbench zeigen** verbirgt das Fenster und legt die Icons dort ab. Sie lassen sich anklicken und verschieben; ein Doppelklick auf eines holt das Programm zurück. Gespeichert werden sie nirgends.
 
 ## Text
 
@@ -224,6 +268,10 @@ Die Einstellungen stehen in der Datei `PNGIconEditor.prefs` neben dem Programm.
 
 Die Sprache ist Englisch, Türkisch oder Deutsch. **System** nimmt die aus den Voreinstellungen Locale, das kann auch Spanisch sein: sein Katalog und die Anleitung sind dabei. Weitere Sprachen lassen sich ergänzen, siehe `ReadMe` in der Schublade `Catalogs`.
 
+## Als Icon ablegen
+
+Rechte Amiga-Taste J oder **Als Icon ablegen** im Menü Projekt macht aus dem Programm ein Icon auf der Workbench, damit Platz für andere Fenster ist. Ein Doppelklick darauf holt es mit der Zeichnung und allen Rückgängig-Schritten zurück. Eine Datei, die darauf gezogen wird, wird geöffnet. Ein eigener Schirm ist so lange geschlossen. Unter AmigaOS 3 hat auch die Titelleiste einen Knopf dafür.
+
 ## Tasten
 
 Die Tasten der Werkzeuge stehen in der Tabelle unter [Werkzeuge](#werkzeuge).
@@ -235,6 +283,9 @@ Die Tasten der Werkzeuge stehen in der Tabelle unter [Werkzeuge](#werkzeuge).
 | `F` | In das Fenster einpassen |
 | `#` | Pixelraster |
 | `H` | Alpha zeigen |
+| `S` | Auf der Workbench |
+| `Y` | Protokoll |
+| `N` | Neue Ebene |
 | `J` | Auf beides, nur Farbe, nur Alpha zeichnen |
 | `[` `]` | Pinsel kleiner, größer |
 | `X` | Die beiden Farben tauschen |
@@ -257,6 +308,7 @@ Mit der rechten Amiga-Taste oder Ctrl:
 | `B` `T` | Teil einfügen, Klicktest |
 | `M` `P` | Farbe mischen, Einstellungen |
 | `H` `K` `G` | Hilfe, Tastaturkürzel, dieses Handbuch |
+| `J` | Als Icon ablegen |
 | `Q` | Beenden |
 
 In diesem Handbuch blättern die Pfeiltasten und das Mausrad, die Leertaste geht eine Seite weiter, Esc schließt es.
@@ -295,12 +347,15 @@ Koordinaten beginnen mit 0,0 in der linken oberen Ecke. Werte in Klammern dürfe
 | `SELECT x y Breite Höhe`, `SELECT ALL\|NONE`, `WAND x y` | Auswählen |
 | `MOVE x y`, `CUT`, `COPY`, `PASTE`, `CLEAR` | Arbeiten mit der Auswahl |
 | `FLIP H\|V`, `ROTATE Grad [Breite%] [Höhe%]` | Spiegeln, drehen, skalieren |
+| `ALIGN LEFT\|CENTER\|RIGHT TOP\|MIDDLE\|BOTTOM` | Richtet die Zeichnung oder die Auswahl aus; ein Wort oder beide |
 | `ADJUST Farbton [Sättigung] [Helligkeit] [Kontrast]` | Ändert die Farben |
 | `OPACITY Prozent [weicher Rand] [HARD]` | Ändert die Deckkraft, 0 bis 200 Prozent; weicher Rand 0 bis 16 |
 | `SHADOW` | Mit den Werten des Fensters Schatten / Kontur |
 | `PART Name [Größe]` | Ein Bild aus der Schublade Parts |
+| `LAYER ...` | Arbeitet mit den Ebenen: `NEW [Name]`, `COPY`, `DELETE`, `UP`, `DOWN`, `MERGE`, `FLATTEN`, `NAME Name`, `OPACITY Prozent`; `SELECT`, `SHOW`, `HIDE` mit einer Nummer, 1 ist die unterste. `KEEP`: beim Speichern entsteht auch die Arbeitsdatei. Ein Skript bekommt eine neue Ebene nur mit `LAYER NEW` |
 | `UNDO`, `REDO`, `TOFRONT`, `QUIT` | |
-| `GET Wert` | VERSION, FILE, WIDTH, HEIGHT, STATE, CHANGED, TYPE, STACK, DEFTOOL, TOOLTYPES, COLOR, COLOR2, BRUSH, SELECTION, ERROR |
+| `ICONIFY` | Legt das Fenster als Icon ab, jeder andere Befehl holt es zurück |
+| `GET Wert` | VERSION, FILE, WIDTH, HEIGHT, STATE, CHANGED, TYPE, STACK, DEFTOOL, TOOLTYPES, COLOR, COLOR2, BRUSH, SELECTION, LAYERS, LAYER, ERROR |
 | `SET TYPE\|STACK\|DEFTOOL\|TOOLTYPES Wert` | Zeilen der Merkmale werden durch `'0A'x` getrennt |
 
 RC ist 0, oder 5, wenn es nichts zu liefern gibt, 10, wenn der Befehl misslang, 20, wenn er unbekannt ist. `GET ERROR` nennt den Grund. Befehle fragen nie nach: um eine Datei zu ersetzen oder Änderungen zu verwerfen, `FORCE` an das Ende des Befehls setzen.

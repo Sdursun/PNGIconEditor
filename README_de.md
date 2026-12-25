@@ -15,6 +15,10 @@ Auf der Workbench hat ein Icon zwei Bilder: eines wird normal gezeigt, das ander
 - Farbe und Alphakanal zusammen oder getrennt zeichnen, weiche Kanten nach Zahlen
 - Auswahl als Rahmen, mit Lasso oder Zauberstab; frei skalieren und drehen
 - Das aktive Bild mit einem Klick: Leuchten, Dunkles Leuchten, Dunkler, Heller und mehr
+- Bis zu 12 Ebenen je Bild, gespeichert in einer Arbeitsdatei neben dem Icon: Plakette, Schatten oder Text bleiben beweglich
+- Alle Schritte als kleine Bilder, zu jedem kann man zurück
+- Zeigt vor dem Speichern, wie das Icon in jedem Format auf der Workbench aussieht
+- Lässt sich zu einem Icon auf der Workbench verkleinern
 - 28 fertige Teile, Schatten, Kontur, Farbänderungen
 - Öffnet PNG- und Dual-PNG-Icons, Icons von AmigaOS 4, SmartIcons, GlowIcons, NewIcons und ältere
 - Importiert jedes Bildformat, für das es einen Datatype gibt
@@ -32,6 +36,10 @@ Auf der Workbench hat ein Icon zwei Bilder: eines wird normal gezeigt, das ander
 | Das Dateifenster | Fertige Teile |
 |---|---|
 | ![Das Dateifenster](docs/Images/de_files.png) | ![Fertige Teile](docs/Images/de_parts.png) |
+
+| Ebenen | Auf der Workbench |
+|---|---|
+| ![Ebenen](docs/Images/de_layers.png) | ![Auf der Workbench](docs/Images/de_desk.png) |
 
 ## Download
 

@@ -1,4 +1,4 @@
-# PNGIconEditor 1.9
+# PNGIconEditor 1.10
 
 Editor for dual PNG icons, for AmigaOS 3. (c) 2026 Serkan Dursun
 
@@ -27,6 +27,9 @@ Both states always have the same size, 1 to 256 pixels. On Workbench 48 to 64 pi
 - The buttons and the list on the left change the size. If there is a drawing, the program asks: scale it **smooth** or **sharp**, or **crop / expand**.
 - The mouse wheel, `+` and `-` zoom. The middle mouse button moves the view. `F` fits the canvas into the window.
 - `F10` or **Focus** leaves only the canvas.
+- **History** (`Y`) shows all steps as small pictures. A click goes back to one of them, or forward again: nothing is lost until you draw something new.
+
+![The window History](Images/en_history.png)
 - The checker pattern shows transparent places; it is not saved.
 
 ## Tools
@@ -64,6 +67,9 @@ The panel below the tools has the options of the chosen one.
 - You can also type a value like `#306082` into the box.
 - **Replace** changes the second color to the first one in the picture.
 - **Icon** makes the palette from the colors of the icon. **Load** reads `.hex` (Lospec) and `.gpl` (GIMP) palettes.
+- **Custom...** (right Amiga M) mixes a color. The row below shows the colors that match it: darker and lighter shades, its neighbors on the color wheel, the two at one third, and the opposite one. A click takes one, **Add all** puts them into the palette, and a click on **Old** goes back.
+
+![The window Custom Color](Images/en_mixer.png)
 
 ## Alpha
 
@@ -95,6 +101,7 @@ The opacity of a pixel is its alpha value. With **Draw** in the panel Colors it 
 - Drag inside the selection to move it; the arrow keys move it by one pixel.
 - Copy, Cut, Paste, Flip, Rotate, Color and Shadow / Outline change the selection, or the whole picture if there is none.
 - Esc ends the selection.
+- **Center** puts the drawing, or what is selected, in the middle of the canvas. **Align** in the menu Edit also moves it to an edge. Empty pixels around the drawing do not count.
 
 ![The handles of a selection](Images/en_handles.png)
 
@@ -115,6 +122,30 @@ With the tool **Select** it has handles. The white ones scale it, Shift keeps it
 - **Save the selection as a part** adds your own. Every PNG you put into the drawer `Parts` is in the list too.
 
 > A part comes to the open state only. To have it in both, finish the normal picture first, then make Selected from it.
+
+## Layers
+
+![The panel Layers](Images/en_layers.png)
+
+With layers the parts of an icon stay apart: the drawer, a sign on it, its shadow, a text. Each of them can be moved, changed or hidden later, without a hole in what lies below. The panel is behind the tab **Layers**, next to **Live Preview**. Normal and Selected have their own layers, up to 12 each.
+
+- A click on a layer chooses it: the tools draw only there, and Color, Shadow, Opacity and the others change only this layer.
+- A second click selects what is on it. Then drag it, or scale and turn it with the handles.
+- The box in front of the name hides the layer and shows it again.
+- The highest layer in the list lies on top. The buttons make a new layer (`N`), duplicate it, delete it, move it up and down, and merge it with the one below.
+- **Opacity** makes the whole layer weaker. The drawing itself does not change.
+- Text, parts, what you paste and shadows get a layer of their own. Switch that off in the menu **Layer** if you do not want it. The menu also has **Rename** and **Merge All**.
+
+> **Normal → Selected** copies the layers too. An effect makes the Selected picture from all visible layers and puts it on one layer.
+
+An icon file has no layers, only the finished picture. The first time you save a drawing with layers, the program asks:
+
+- **Save both** writes the icon and a work file beside it: `Test.info` and `Test.pie`. From then on **Save** writes both.
+- **Only the icon** writes the finished picture. The layers are lost when you close the drawing.
+
+If you open an icon that has a work file, the program asks whether you want the layers. Only the `.info` is needed to use the icon or to give it away.
+
+> If you merge the layers and save, the work file has only one layer too.
 
 ## Normal and Selected
 
@@ -142,6 +173,19 @@ With the tool **Select** it has handles. The white ones scale it, Shift keeps it
 | GlowIcon | Darker, with hard rings in white, yellow and gold, as on the icons of AmigaOS 3.5 |
 
 > The effect replaces the Selected picture. If you had drawn one by hand, **Undo** brings it back.
+
+## On Workbench
+
+![The window On Workbench](Images/en_desk.png)
+
+**On Workbench...** (`S`) shows how the icon will really look: next to icons of your system disk, with your Workbench wallpaper behind them. So you see before saving what each format makes of the drawing.
+
+- **Dual PNG** has all colors and soft edges.
+- **SmartIcon** and **GlowIcon** have at most 256 colors; a GlowIcon has hard edges.
+- **Smart, 256 colors** is the SmartIcon on a screen or with an icon.library without transparency: soft edges become gray.
+- A click on an icon shows its Selected state. **Twice as large** shows the edges better.
+
+**Show it on the real Workbench** hides the window and puts the icons there. Click them, drag them around; a double click on one of them brings the program back. They are not saved anywhere.
 
 ## Text
 
@@ -224,6 +268,10 @@ The settings are in the file `PNGIconEditor.prefs` next to the program.
 
 The language is English, Turkish or German. **System** takes the one of the preferences Locale, that can also be Spanish: its catalog and its manual come with the program. More languages can be added, see `ReadMe` in the drawer `Catalogs`.
 
+## Iconify
+
+Right Amiga J or **Iconify** in the menu Project puts the program away as an icon on Workbench, so that there is room for other windows. A double click on the icon brings it back with the drawing and all undo steps. A file dropped on it is opened. An own screen closes meanwhile. On AmigaOS 3 the title bar has a button for it too.
+
 ## Keys
 
 The keys of the tools are in the table in [Tools](#tools).
@@ -235,6 +283,9 @@ The keys of the tools are in the table in [Tools](#tools).
 | `F` | Fit into the window |
 | `#` | Pixel grid |
 | `H` | Show alpha |
+| `S` | On Workbench |
+| `Y` | History |
+| `N` | New layer |
 | `J` | Draw both, only color, only alpha |
 | `[` `]` | Brush smaller, larger |
 | `X` | Swap the two colors |
@@ -257,6 +308,7 @@ With right Amiga or Ctrl:
 | `B` `T` | Insert a part, Test Click |
 | `M` `P` | Mix a color, Settings |
 | `H` `K` `G` | Help, shortcuts, this manual |
+| `J` | Iconify |
 | `Q` | Quit |
 
 In this manual the arrow keys and the wheel scroll, Space goes on by a page, Esc closes it.
@@ -295,12 +347,15 @@ Coordinates start at 0,0 in the top left corner. Values in brackets may be left 
 | `SELECT x y width height`, `SELECT ALL\|NONE`, `WAND x y` | Select |
 | `MOVE x y`, `CUT`, `COPY`, `PASTE`, `CLEAR` | Work with the selection |
 | `FLIP H\|V`, `ROTATE degrees [width%] [height%]` | Flip, turn, scale |
+| `ALIGN LEFT\|CENTER\|RIGHT TOP\|MIDDLE\|BOTTOM` | Moves the drawing or the selection; one word or both |
 | `ADJUST hue [saturation] [brightness] [contrast]` | Changes the colors |
 | `OPACITY percent [soft edge] [HARD]` | Changes the opacity, 0 to 200 percent; soft edge 0 to 16 |
 | `SHADOW` | With the values of the window Shadow / Outline |
 | `PART name [size]` | A picture of the drawer Parts |
+| `LAYER ...` | Work with the layers: `NEW [name]`, `COPY`, `DELETE`, `UP`, `DOWN`, `MERGE`, `FLATTEN`, `NAME name`, `OPACITY percent`; `SELECT`, `SHOW`, `HIDE` with a number, 1 is the lowest. `KEEP`: saving also writes the work file. A script gets a new layer only with `LAYER NEW` |
 | `UNDO`, `REDO`, `TOFRONT`, `QUIT` | |
-| `GET value` | VERSION, FILE, WIDTH, HEIGHT, STATE, CHANGED, TYPE, STACK, DEFTOOL, TOOLTYPES, COLOR, COLOR2, BRUSH, SELECTION, ERROR |
+| `ICONIFY` | Puts the window away as an icon, every other command brings it back |
+| `GET value` | VERSION, FILE, WIDTH, HEIGHT, STATE, CHANGED, TYPE, STACK, DEFTOOL, TOOLTYPES, COLOR, COLOR2, BRUSH, SELECTION, LAYERS, LAYER, ERROR |
 | `SET TYPE\|STACK\|DEFTOOL\|TOOLTYPES value` | Lines of the tool types are divided by `'0A'x` |
 
 RC is 0, or 5 if there is nothing to give, 10 if the command failed, 20 if it is unknown. `GET ERROR` has the reason. Commands never ask: to replace a file or lose changes, add `FORCE` at the end of the command.
