@@ -61,10 +61,18 @@ Download: [PNGIconPack.lha](https://github.com/Sdursun/PNGIconEditor/releases/do
 
 ![PNGIconPack](screenshots/iconpack.png)
 
+### OS32 Dreams
+
+**OS32 Dreams** has 48 new 3D pictures for the icons of AmigaOS 3.2, each with a Normal and a Selected image, as dual PNG icons in 96 x 96 and 64 x 64 pixels. The Shell is a sea shell with a pearl, RAM a city of chips, and the Trashcan has a black hole inside. All pictures are new, made with the help of AI, and may be used and changed in any way. See its [readme](aminet/OS32Dreams.readme).
+
+Download: [OS32Dreams.lha](https://github.com/Sdursun/PNGIconEditor/releases/download/os32dreams-1.0/OS32Dreams.lha)
+
+![OS32 Dreams](screenshots/os32dreams.png)
+
 ## Documentation
 
 - Manual: [English](docs/manual_en.md), [Türkçe](docs/manual_tr.md), [Deutsch](docs/manual_de.md), [Español](docs/manual_es.md)
-- Readme files of the packages: [AmigaOS 3](aminet/PNGIconEditor.readme), [AmigaOS 4](aminet/PNGIconEditor_OS4.readme), [MorphOS](aminet/PNGIconEditor_MorphOS.readme), [PNGIconPack](aminet/PNGIconPack.readme)
+- Readme files of the packages: [AmigaOS 3](aminet/PNGIconEditor.readme), [AmigaOS 4](aminet/PNGIconEditor_OS4.readme), [MorphOS](aminet/PNGIconEditor_MorphOS.readme), [PNGIconPack](aminet/PNGIconPack.readme), [OS32Dreams](aminet/OS32Dreams.readme)
 
 This repository has the documentation and the pictures. It does not contain the source code.
 

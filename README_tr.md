@@ -61,10 +61,18 @@ Download: [PNGIconPack.lha](https://github.com/Sdursun/PNGIconEditor/releases/do
 
 ![PNGIconPack](screenshots/iconpack.png)
 
+### OS32 Dreams
+
+**OS32 Dreams** içinde AmigaOS 3.2 ikonları için 48 yeni 3D resim var. Her birinin normal ve seçili hali, 96 x 96 ve 64 x 64 piksellik ikili PNG ikon olarak bulunur. Shell inci taşıyan bir deniz kabuğu, RAM çiplerden bir şehir, çöp kutusunun içinde ise bir kara delik var. Resimlerin hepsi yeni, yapay zeka yardımıyla yapıldı, istendiği gibi kullanılabilir ve değiştirilebilir. Ayrıntılar [readme](aminet/OS32Dreams.readme) dosyasında (İngilizce).
+
+Download: [OS32Dreams.lha](https://github.com/Sdursun/PNGIconEditor/releases/download/os32dreams-1.0/OS32Dreams.lha)
+
+![OS32 Dreams](screenshots/os32dreams.png)
+
 ## Belgeler
 
 - Kılavuz: [English](docs/manual_en.md), [Türkçe](docs/manual_tr.md), [Deutsch](docs/manual_de.md), [Español](docs/manual_es.md)
-- Paketlerin readme dosyaları: [AmigaOS 3](aminet/PNGIconEditor.readme), [AmigaOS 4](aminet/PNGIconEditor_OS4.readme), [MorphOS](aminet/PNGIconEditor_MorphOS.readme), [PNGIconPack](aminet/PNGIconPack.readme)
+- Paketlerin readme dosyaları: [AmigaOS 3](aminet/PNGIconEditor.readme), [AmigaOS 4](aminet/PNGIconEditor_OS4.readme), [MorphOS](aminet/PNGIconEditor_MorphOS.readme), [PNGIconPack](aminet/PNGIconPack.readme), [OS32Dreams](aminet/OS32Dreams.readme)
 
 Bu depoda belgeler ve resimler var, kaynak kod yok.
 

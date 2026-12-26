@@ -1,0 +1,40 @@
+Short:        48 new 3D icons for AmigaOS 3.2, PNG
+Author:       Serkan Dursun
+Uploader:     blasterreal@gmail.com (Serkan Dursun)
+Type:         pix/picon
+Version:      1.0
+Architecture: generic
+
+The icons of AmigaOS 3.2, dreamed again: 48 new pictures in 3D, each
+with a Normal and a Selected image. The Shell is a sea shell with a pearl
+that shows 1>, RexxMast a T. rex with a crown, RAM a city of chips, the
+Trashcan has a black hole inside, and the mouse of the Input settings
+finds its cheese when it is selected.
+
+- 9 drawers    Drawer, System, Prefs, Tools, Utilities, Devs, Storage,
+               Expansion, WBStartup
+- 6 disks      Workbench, RAM, HardDisk, Disk, CD, Trashcan
+- 14 programs  Shell, RexxMast, NoFastMem, Help, Find, Format, Mounter,
+               TextEdit, IconEdit, Calculator, GraphicDump, HDToolbox,
+               Clock, MultiView
+- 12 settings  ScreenMode, Locale, Palette, Sound, Printer, Time, Input,
+               Font, Pointer, WBPattern, Serial, Workbench
+- 7 files      Project, Picture, Music, Guide, Archive, Install, Tool
+
+Every icon is there in two sizes, 96 x 96 and 64 x 64 pixels.
+Preview.png shows all of them.
+
+Requirements: an icon.library that shows PNG icons, e.g. the one of
+Peter Keunecke.
+
+Installation: unpack the archive anywhere. Do not copy these icons over
+the icons of your system: an icon also holds settings, like tool types,
+the default tool and the stack. Replace only the pictures instead.
+PNGIconEditor (gfx/edit) does this with "Put Pictures into Icon". Keep a
+copy of the old icons.
+
+The icons in the drawer Disks are project icons, because the Workbench
+does not show disk icons inside a drawer.
+
+All pictures are new, none is taken from AmigaOS. They were made with the
+help of AI (Claude). You may use and change them in any way you like.
