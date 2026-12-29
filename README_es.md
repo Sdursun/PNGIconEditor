@@ -19,6 +19,7 @@ En Workbench un icono tiene dos imágenes: una se muestra normalmente y la otra 
 - Todos los pasos como imágenes pequeñas para volver a cualquiera de ellos
 - Muestra cómo se ve el icono en cada formato en el Workbench antes de guardarlo
 - Se puede reducir a un icono en el Workbench
+- La vista previa muestra la imagen en el formato en que se guardará; los SmartIcons tienen intervalos de opacidad ajustables y, si se desea, degradados más suaves
 - 28 piezas preparadas, sombra, contorno, cambios de color
 - Abre iconos PNG y PNG dobles, iconos de AmigaOS 4, SmartIcons, GlowIcons, NewIcons y otros más antiguos
 - Importa cualquier formato de imagen que tenga un datatype

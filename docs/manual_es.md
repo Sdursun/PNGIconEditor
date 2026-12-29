@@ -1,4 +1,4 @@
-# PNGIconEditor 1.10
+# PNGIconEditor 1.11
 
 Editor de iconos PNG dobles, para AmigaOS 3. (c) 2026 Serkan Dursun
 
@@ -22,11 +22,12 @@ El tamaño y las herramientas están a la izquierda, el lienzo en el centro, la 
 
 ## Lienzo
 
-Ambos estados tienen siempre el mismo tamaño, de 1 a 256 píxeles. En Workbench lo habitual son de 48 a 64 píxeles.
+Ambos estados tienen siempre el mismo tamaño, de 1 a 256 píxeles. En Workbench lo habitual son de 46 a 64 píxeles, a menudo 46 × 46.
 
 - Los botones y la lista de la izquierda cambian el tamaño. Si ya hay un dibujo, el programa pregunta: **Escala suave**, **Escala nítida** o **Recortar**, que también puede ampliar el lienzo.
 - La rueda del ratón, `+` y `-` cambian el zoom. El botón central del ratón mueve la vista. `F` ajusta el lienzo a la ventana.
 - `F10` o **Enfocar** deja solo el lienzo.
+- La barra de título muestra la ruta completa del icono y un `*` si hay cambios sin guardar. La línea inferior muestra el tamaño, el zoom y cuántos colores usa el estado que está en el lienzo.
 - **Historial** (`Y`) muestra todos los pasos como imágenes pequeñas. Un clic vuelve a uno de ellos, o avanza de nuevo: nada se pierde hasta que dibujes algo nuevo.
 
 ![La ventana Historial](Images/es_history.png)
@@ -231,18 +232,22 @@ Si el programa funciona en Workbench, también se pueden soltar iconos e imágen
 
 **Guardar** escribe un icono PNG doble, un GlowIcon o un SmartIcon, según lo elegido en las preferencias. Pregunta antes de sustituir un icono de otro formato.
 
-Un **GlowIcon** es el icono de AmigaOS 3.5 y posteriores. Se ve aunque no haya soporte para iconos PNG, también en otros sistemas. Elígelo en las preferencias, General:
+Un **GlowIcon** es el icono de AmigaOS 3.5 y posteriores. Se ve aunque no haya soporte para iconos PNG, también en otros sistemas. Elígelo en las preferencias, Al guardar:
 
-![Las preferencias, General, con GlowIcon](Images/es_general.png)
+![Las preferencias, Al guardar, con SmartIcon](Images/es_general.png)
 
 - Un píxel está o no está: los píxeles con una opacidad de 128 o más quedan opacos, los demás desaparecen. Los bordes suaves y las sombras quedan duros.
 - Cada imagen tiene hasta 256 colores, y uno de ellos es el transparente. Elige menos con **Colores** para pantallas con pocos colores.
+- **Suavizar los degradados con una trama fina** mezcla colores vecinos si la imagen tiene demasiados. Así no se ven escalones en los degradados suaves. Las zonas de un solo color quedan limpias.
 
 Un **SmartIcon** es un GlowIcon cuyos bordes y sombras pueden seguir siendo suaves: además de los píxeles opacos tiene dos niveles semitransparentes, con una opacidad del 38 % y del 63 %.
 
 - Se carga más rápido que un icono PNG y necesita menos memoria.
 - Necesita la `icon.library` 46.4 o posterior de Peter Keunecke. Otras muestran los píxeles semitransparentes opacos y grisáceos.
 - Los colores semitransparentes son aproximados: 27 con el 38 % y 216 con el 63 % de opacidad. Cuentan como colores de la imagen.
+- En las preferencias, tres controles fijan desde qué opacidad un píxel pasa al 38 %, al 63 % o a ser sólido. **icon.library** pone los intervalos que usa esa biblioteca. No se pueden ajustar de modo que un icono cambie al abrirlo y volver a guardarlo.
+
+La vista previa y su ventana propia muestran las imágenes tal como quedan en el formato elegido, medio segundo después del último cambio. El nombre del formato está debajo de las imágenes. El lienzo y las imágenes de abajo conservan toda la calidad.
 
 La imagen en el programa no cambia: guárdala también como icono PNG doble si quieres conservar los bordes suaves.
 
@@ -262,7 +267,8 @@ Amiga derecha P o el menú Preferencias.
 
 - **Pantalla:** una ventana en Workbench o una pantalla propia con el modo que elijas. Una pantalla nueva vuelve a la anterior a los 15 segundos si no se confirma. Aquí están también la fuente, el tamaño y los colores de la interfaz. En AmigaOS 3 los marcos de las ventanas tienen también estos colores; sin la marca son los del sistema.
 - **Lienzo:** el ajedrezado, las líneas de la cuadrícula, la intensidad de Ver el otro estado y lo que hace el botón derecho del ratón.
-- **General:** tamaño y tipo de un icono nuevo, pasos para deshacer, idioma, formato de los iconos guardados, copias de seguridad y si se recuerdan las preferencias.
+- **Al guardar:** formato de los iconos guardados con sus colores y su opacidad, y copias de seguridad.
+- **General:** tamaño y tipo de un icono nuevo, pasos para deshacer, idioma y si se recuerdan las preferencias.
 
 Las preferencias están en el archivo `PNGIconEditor.prefs`, junto al programa.
 

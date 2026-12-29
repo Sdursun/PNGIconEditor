@@ -1,4 +1,4 @@
-# PNGIconEditor 1.10
+# PNGIconEditor 1.11
 
 Editor for dual PNG icons, for AmigaOS 3. (c) 2026 Serkan Dursun
 
@@ -22,11 +22,12 @@ Size and tools are on the left, the canvas is in the middle, preview and colors 
 
 ## Canvas
 
-Both states always have the same size, 1 to 256 pixels. On Workbench 48 to 64 pixels are usual.
+Both states always have the same size, 1 to 256 pixels. On Workbench 46 to 64 pixels are usual, often 46 × 46.
 
 - The buttons and the list on the left change the size. If there is a drawing, the program asks: scale it **smooth** or **sharp**, or **crop / expand**.
 - The mouse wheel, `+` and `-` zoom. The middle mouse button moves the view. `F` fits the canvas into the window.
 - `F10` or **Focus** leaves only the canvas.
+- The title bar shows the whole path of the icon, and `*` when it has changes that are not saved. The line at the bottom shows the size, the zoom and how many colors the state on the canvas uses.
 - **History** (`Y`) shows all steps as small pictures. A click goes back to one of them, or forward again: nothing is lost until you draw something new.
 
 ![The window History](Images/en_history.png)
@@ -231,18 +232,22 @@ Icons and pictures can also be dropped on the window if the program runs on Work
 
 **Save** writes a dual PNG icon, a GlowIcon or a SmartIcon, as chosen in the settings. It asks before it replaces an icon in another format.
 
-A **GlowIcon** is the icon of AmigaOS 3.5 and later. It is shown without support for PNG icons, also on other systems. Choose it in the settings, General:
+A **GlowIcon** is the icon of AmigaOS 3.5 and later. It is shown without support for PNG icons, also on other systems. Choose it in the settings, Saving:
 
-![The settings, General, with GlowIcon](Images/en_general.png)
+![The settings, Saving, with SmartIcon](Images/en_general.png)
 
 - A pixel is there or not: pixels with an opacity of 128 or more become solid, the others disappear. Soft edges and shadows become hard.
 - Each picture has up to 256 colors, one of them is the transparent one. Choose less with **Colors** for screens with few colors.
+- **Smooth gradients with a fine pattern** mixes neighboring colors where a picture has more than fit. That hides the steps in soft gradients. Areas of one color stay clean.
 
 A **SmartIcon** is a GlowIcon whose edges and shadows can stay soft: besides solid pixels it has two half transparent levels, with 38 % and 63 % opacity.
 
 - It loads faster than a PNG icon and needs less memory.
 - It needs the `icon.library` 46.4 or later of Peter Keunecke. Others show the half transparent pixels solid and grayish.
 - The half transparent colors are rough: 27 with 38 % and 216 with 63 % opacity. They count as colors of the picture.
+- The settings have three sliders for the opacity from which a pixel gets 38 %, 63 % or becomes solid. **icon.library** sets the ranges this library uses itself. They cannot be set so that an icon changes when it is opened and saved again.
+
+**Live Preview** and **Pop out** show the pictures as they look in the chosen format, half a second after the last change. The name of the format is below the pictures. The canvas and the pictures below stay in full quality.
 
 The picture in the program stays as it was: save it as a dual PNG icon too if you want to keep the soft edges.
 
@@ -262,7 +267,8 @@ Right Amiga P or the menu Settings.
 
 - **Display:** a window on Workbench or an own screen with the mode you choose. A new screen goes back after 15 seconds if it is not confirmed. Font, size and colors of the interface are here too. On AmigaOS 3 the frames of the windows have these colors as well; without the check mark they are those of the system.
 - **Canvas:** checker pattern, grid lines, strength of Show other state, what the right mouse button does.
-- **General:** size and type of a new icon, undo steps, language, the format of saved icons, backups, and remembering the settings.
+- **Saving:** the format of saved icons with its colors and opacity, and backups.
+- **General:** size and type of a new icon, undo steps, language, and remembering the settings.
 
 The settings are in the file `PNGIconEditor.prefs` next to the program.
 

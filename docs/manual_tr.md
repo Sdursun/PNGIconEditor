@@ -1,4 +1,4 @@
-# PNGIconEditor 1.10
+# PNGIconEditor 1.11
 
 AmigaOS 3 için ikili PNG ikon düzenleyici. (c) 2026 Serkan Dursun
 
@@ -22,11 +22,12 @@ Solda boy ve araçlar, ortada tuval, sağda önizleme ve renkler, altta ikonun i
 
 ## Tuval
 
-İki durumun boyu hep aynıdır, 1 ile 256 piksel arası. Workbench için en çok 48 ile 64 piksel kullanılır.
+İki durumun boyu hep aynıdır, 1 ile 256 piksel arası. Workbench için en çok 46 ile 64 piksel arası, sık sık da 46 × 46 kullanılır.
 
 - Soldaki düğmeler ve liste boyu değiştirir. Çizim varken program sorar: **Yumuşak** ya da **Keskin** ölçekle, veya **Kırp / Genişlet**.
 - Fare tekerleği, `+` ve `-` yakınlaştırır. Orta fare düğmesi görünümü taşır. `F` tuvali pencereye sığdırır.
 - `F10` ya da **Odak** yalnız tuvali bırakır.
+- Başlık çubuğunda ikonun tam yolu durur; kaydedilmemiş değişiklik varsa sonunda `*` görünür. En alttaki satır boyutu, yakınlaştırmayı ve tuvaldeki durumun kaç renk kullandığını gösterir.
 - **Geçmiş** (`Y`) bütün adımları küçük resimler olarak gösterir. Tıklayınca o adıma dönersin, sonra yine ileri gidebilirsin: yeni bir şey çizene kadar hiçbir adım kaybolmaz.
 
 ![Geçmiş penceresi](Images/tr_history.png)
@@ -231,18 +232,22 @@ Program Workbench'te çalışıyorsa ikon ve resimler pencereye de bırakılabil
 
 **Kaydet**, ayarlarda seçilene göre ikili PNG ikon, GlowIcon ya da SmartIcon yazar. Başka biçimdeki bir ikonun yerine yazmadan önce sorar.
 
-**GlowIcon**, AmigaOS 3.5 ve sonrasının ikonudur. PNG desteği olmadan da, başka sistemlerde de görünür. Ayarlarda, Genel sekmesinden seçilir:
+**GlowIcon**, AmigaOS 3.5 ve sonrasının ikonudur. PNG desteği olmadan da, başka sistemlerde de görünür. Ayarlarda, Kaydetme sekmesinden seçilir:
 
-![Ayarlar, Genel sekmesi, GlowIcon seçili](Images/tr_general.png)
+![Ayarlar, Kaydetme sekmesi, SmartIcon seçili](Images/tr_general.png)
 
 - Bir piksel ya vardır ya yoktur: opaklığı 128 ve üstü olanlar tam görünür, ötekiler kaybolur. Yumuşak kenarlar ve gölgeler sertleşir.
 - Her resimde en çok 256 renk olur, biri saydam renktir. Az renkli ekranlar için **Renkler** ile azalt.
+- **Renk geçişlerini ince noktalarla yumuşat**, renkler sığmayınca komşu renkleri karıştırır. Böylece yumuşak geçişlerdeki basamaklar görünmez olur. Tek renkli alanlar temiz kalır.
 
 **SmartIcon**, kenarları ve gölgeleri yumuşak kalabilen bir GlowIcon'dur: tam görünen piksellerin yanında %38 ve %63 opaklıkta iki yarı saydam düzeyi vardır.
 
 - PNG ikondan hızlı yüklenir ve daha az bellek ister.
 - Peter Keunecke'nin `icon.library` 46.4 ya da sonraki sürümünü gerektirir. Başkaları yarı saydam pikselleri opak ve grimsi gösterir.
 - Yarı saydam renkler kabadır: %38 opaklıkta 27, %63 opaklıkta 216 renk vardır. Bunlar resmin renklerinden sayılır.
+- Ayarlardaki üç sürgü, bir pikselin hangi opaklıktan başlayarak %38, %63 ya da tam dolu olacağını belirler. **icon.library** düğmesi bu kütüphanenin kendi aralıklarını seçer. Aralıklar, açılıp yeniden kaydedilen bir ikonu değiştirecek biçimde ayarlanamaz.
+
+**Canlı Önizleme** ve ayrı penceresi, resimleri seçilen biçimde nasıl görüneceklerse öyle gösterir; son değişiklikten yarım saniye sonra yenilenir. Biçimin adı resimlerin altında yazar. Tuval ve alttaki resimler tam kalitede kalır.
 
 Programdaki resim değişmez: yumuşak kenarları saklamak istersen onu ikili PNG olarak da kaydet.
 
@@ -262,7 +267,8 @@ Sağ Amiga P ya da Ayarlar menüsü.
 
 - **Görünüm:** Workbench'te pencere ya da seçtiğin modda kendi ekranı. Yeni ekran onaylanmazsa 15 saniye sonra geri döner. Arayüzün fontu, boyu ve renkleri de burada. AmigaOS 3'te pencere çerçeveleri de bu renklerdedir; işareti kaldırınca sistemin çerçeveleri gelir.
 - **Tuval:** damalı zemin, ızgara çizgileri, Diğer durumu göster'in gücü, sağ fare düğmesinin işi.
-- **Genel:** yeni ikonun boyu ve türü, geri alma adımları, dil, kaydedilen ikonların biçimi, yedekler ve ayarları hatırlama.
+- **Kaydetme:** kaydedilen ikonların biçimi, renkleri ve opaklığı, yedekler.
+- **Genel:** yeni ikonun boyu ve türü, geri alma adımları, dil ve ayarları hatırlama.
 
 Ayarlar programın yanındaki `PNGIconEditor.prefs` dosyasındadır.
 

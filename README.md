@@ -19,6 +19,7 @@ On Workbench an icon has two pictures: one is shown normally, the other while th
 - All steps as small pictures to go back to
 - Shows how the icon looks in every format on your Workbench, before you save it
 - Iconifies to an icon on the Workbench
+- The preview shows the picture in the format it will be saved in; SmartIcons have adjustable opacity ranges and, if you like, smoother gradients
 - 28 ready parts, shadow, outline, color changes
 - Opens PNG and dual PNG icons, icons of AmigaOS 4, SmartIcons, GlowIcons, NewIcons and older ones
 - Imports every picture format with a datatype

@@ -1,4 +1,4 @@
-# PNGIconEditor 1.10
+# PNGIconEditor 1.11
 
 Editor für Dual-PNG-Icons, für AmigaOS 3. (c) 2026 Serkan Dursun
 
@@ -8,7 +8,7 @@ Auf der Workbench hat ein Icon zwei Bilder: eins für den normalen Zustand und e
 
 Bildgröße und Werkzeuge sind links, die Zeichenfläche ist in der Mitte, Vorschau und Farben sind rechts und die beiden Zustände des Icons unten. Die letzte Zeile erklärt, was gerade unter dem Mauszeiger liegt: um zu erfahren, was ein Knopf tut, einfach darauf zeigen.
 
-## Ein Icon machen
+## Ein Icon erstellen
 
 1. **Neu** anklicken (rechte Amiga-Taste N). Eine Größe wählen, dann auf die leere Fläche oder eine der fertigen Zeichnungen klicken.
 2. Mit den Werkzeugen links den Zustand **Normal** zeichnen. **Rückgängig** nimmt jeden Schritt zurück.
@@ -22,11 +22,12 @@ Bildgröße und Werkzeuge sind links, die Zeichenfläche ist in der Mitte, Vorsc
 
 ## Zeichenfläche
 
-Beide Zustände sind immer gleich groß, 1 bis 256 Pixel. Auf der Workbench sind 48 bis 64 Pixel üblich.
+Beide Zustände sind immer gleich groß, 1 bis 256 Pixel. Auf der Workbench sind 46 bis 64 Pixel üblich, oft 46 × 46.
 
 - Die Knöpfe und die Liste links ändern die Größe. Ist schon etwas gezeichnet, fragt das Programm: **weich** oder **hart skalieren** oder **zuschneiden**.
 - Das Mausrad, `+` und `-` zoomen. Die mittlere Maustaste bewegt die Ansicht. `F` passt die Zeichenfläche in das Fenster ein.
 - `F10` oder **Fokus** lässt nur die Zeichenfläche übrig.
+- Die Titelleiste zeigt den ganzen Pfad des Icons und ein `*`, wenn Änderungen noch nicht gespeichert sind. Die Zeile ganz unten zeigt die Größe, den Zoom und wie viele Farben der Zustand auf der Zeichenfläche hat.
 - **Protokoll** (`Y`) zeigt alle Schritte als kleine Bilder. Ein Klick geht zu einem zurück oder wieder vor: bis zum nächsten Zeichnen geht nichts verloren.
 
 ![Das Fenster Protokoll](Images/de_history.png)
@@ -231,18 +232,22 @@ Icons und Bilder lassen sich auch auf das Fenster ziehen, wenn das Programm auf 
 
 **Speichern** schreibt ein Dual-PNG-Icon, ein GlowIcon oder ein SmartIcon, je nach Einstellung. Bevor es ein Icon in einem anderen Format ersetzt, fragt es.
 
-Ein **GlowIcon** ist das Icon von AmigaOS 3.5 und neuer. Es ist auch ohne Unterstützung für PNG-Icons und auf anderen Systemen zu sehen. Gewählt wird es in den Einstellungen unter Allgemein:
+Ein **GlowIcon** ist das Icon von AmigaOS 3.5 und neuer. Es ist auch ohne Unterstützung für PNG-Icons und auf anderen Systemen zu sehen. Gewählt wird es in den Einstellungen unter Speichern:
 
-![Die Einstellungen, Allgemein, mit GlowIcon](Images/de_general.png)
+![Die Einstellungen, Speichern, mit SmartIcon](Images/de_general.png)
 
 - Ein Pixel ist da oder nicht: Pixel mit einer Deckkraft ab 128 werden deckend, die anderen verschwinden. Weiche Kanten und Schatten werden hart.
 - Jedes Bild hat bis zu 256 Farben, eine davon ist die durchsichtige. Für Bildschirme mit wenigen Farben unter **Farben** weniger wählen.
+- **Verläufe mit einem feinen Muster glätten** mischt benachbarte Farben, wenn ein Bild zu viele hat. Das verdeckt die Stufen in weichen Verläufen. Einfarbige Flächen bleiben sauber.
 
 Ein **SmartIcon** ist ein GlowIcon, dessen Kanten und Schatten weich bleiben können: neben deckenden Pixeln hat es zwei halb durchsichtige Stufen mit 38 % und 63 % Deckkraft.
 
 - Es lädt schneller als ein PNG-Icon und braucht weniger Speicher.
 - Es braucht die `icon.library` 46.4 oder neuer von Peter Keunecke. Andere zeigen die halb durchsichtigen Pixel deckend und gräulich.
 - Die halb durchsichtigen Farben sind grob abgestuft: 27 mit 38 % und 216 mit 63 % Deckkraft. Sie zählen zu den Farben des Bildes.
+- In den Einstellungen legen drei Regler fest, ab welcher Deckkraft ein Pixel 38 %, 63 % oder ganz deckend wird. **icon.library** wählt die Bereiche, die diese Library selbst benutzt. Sie lassen sich nicht so einstellen, dass ein Icon sich beim Öffnen und erneuten Speichern ändert.
+
+Die **Live-Vorschau** und ihr eigenes Fenster zeigen die Bilder so, wie sie im gewählten Format aussehen, eine halbe Sekunde nach der letzten Änderung. Der Name des Formats steht unter den Bildern. Die Fläche und die Bilder unten bleiben in voller Qualität.
 
 Das Bild im Programm bleibt, wie es war: um die weichen Kanten zu behalten, es auch als Dual-PNG-Icon speichern.
 
@@ -262,7 +267,8 @@ Rechte Amiga-Taste P oder das Menü Einstellungen.
 
 - **Anzeige:** ein Fenster auf der Workbench oder ein eigener Schirm im gewählten Modus. Ein neuer Schirm geht nach 15 Sekunden zurück, wenn er nicht bestätigt wird. Auch Schrift, Schriftgröße und Farben der Oberfläche stehen hier. Unter AmigaOS 3 haben auch die Fensterrahmen diese Farben; ohne das Häkchen sind es die des Systems.
 - **Fläche:** Schachbrettmuster, Rasterlinien, Stärke von Anderen Zustand zeigen, Aufgabe der rechten Maustaste.
-- **Allgemein:** Größe und Typ eines neuen Icons, Schritte zurück, Sprache, Format der gespeicherten Icons, Sicherungen und das Merken der Einstellungen.
+- **Speichern:** das Format der gespeicherten Icons mit Farben und Deckkraft, und Sicherungen.
+- **Allgemein:** Größe und Typ eines neuen Icons, Schritte zurück, Sprache und das Merken der Einstellungen.
 
 Die Einstellungen stehen in der Datei `PNGIconEditor.prefs` neben dem Programm.
 

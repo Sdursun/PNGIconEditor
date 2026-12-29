@@ -19,6 +19,7 @@ Workbench'te bir ikonun iki resmi vardır: biri normalde, diğeri ikon seçiliyk
 - Bütün adımlar küçük resim olarak görünür, istenen adıma dönülür
 - İkonun her biçimde Workbench'te nasıl duracağını kaydetmeden gösterir
 - Workbench'te simge durumuna küçülür
+- Önizleme, resmi kaydedileceği biçimde gösterir; SmartIcon için opaklık aralıkları ayarlanabilir, istenirse renk geçişleri yumuşatılır
 - 28 hazır parça, gölge, kontur, renk ayarları
 - PNG ve ikili PNG ikonları, AmigaOS 4 ikonlarını, SmartIcon, GlowIcon, NewIcon ve daha eskilerini açar
 - Datatype'ı olan her resim biçimini içe aktarır

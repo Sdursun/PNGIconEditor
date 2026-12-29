@@ -19,6 +19,7 @@ Auf der Workbench hat ein Icon zwei Bilder: eines wird normal gezeigt, das ander
 - Alle Schritte als kleine Bilder, zu jedem kann man zurück
 - Zeigt vor dem Speichern, wie das Icon in jedem Format auf der Workbench aussieht
 - Lässt sich zu einem Icon auf der Workbench verkleinern
+- Die Vorschau zeigt das Bild im Format, in dem es gespeichert wird; SmartIcons haben einstellbare Deckkraft-Bereiche und auf Wunsch glattere Verläufe
 - 28 fertige Teile, Schatten, Kontur, Farbänderungen
 - Öffnet PNG- und Dual-PNG-Icons, Icons von AmigaOS 4, SmartIcons, GlowIcons, NewIcons und ältere
 - Importiert jedes Bildformat, für das es einen Datatype gibt
